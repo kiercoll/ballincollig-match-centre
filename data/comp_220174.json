@@ -104,12 +104,12 @@
   {
    "pos": 0,
    "team": "Bandon RFC",
-   "pld": 1,
+   "pld": 2,
    "w": 0,
-   "d": 0,
+   "d": 1,
    "l": 1,
    "bp": null,
-   "pts": 0,
+   "pts": 2,
    "f": null,
    "a": null,
    "diff": null,
@@ -118,12 +118,12 @@
   {
    "pos": 0,
    "team": "Clonakilty RFC",
-   "pld": 1,
+   "pld": 2,
    "w": 0,
-   "d": 0,
+   "d": 1,
    "l": 1,
    "bp": null,
-   "pts": 0,
+   "pts": 2,
    "f": null,
    "a": null,
    "diff": null,
@@ -146,19 +146,11 @@
  ],
  "fixtures": [
   {
-   "date": "2026-11-13",
-   "time": "19:30",
-   "home": "Clonakilty RFC",
-   "away": "Bandon RFC",
-   "venue": "The Vale",
-   "round": null
-  },
-  {
-   "date": "2026-11-14",
-   "time": "12:00",
-   "home": "Skibbereen RFC",
+   "date": "2026-11-20",
+   "time": "18:00",
+   "home": "Cork Constitution FC White",
    "away": "Dolphin-Sundays Well",
-   "venue": "Skibbereen",
+   "venue": "Temple Hill",
    "round": null
   },
   {
@@ -172,25 +164,17 @@
   {
    "date": "2026-11-21",
    "time": "12:00",
-   "home": "Cork Constitution FC White",
-   "away": "Dolphin-Sundays Well",
-   "venue": "Temple Hill",
-   "round": null
-  },
-  {
-   "date": "2026-11-21",
-   "time": "12:00",
-   "home": "Kinsale RFC",
-   "away": "Crosshaven RFC",
-   "venue": "Kinsale",
-   "round": null
-  },
-  {
-   "date": "2026-11-21",
-   "time": "12:00",
    "home": "Skibbereen RFC",
    "away": "Highfield RFC",
    "venue": "Skibbereen",
+   "round": null
+  },
+  {
+   "date": "2026-11-21",
+   "time": "14:30",
+   "home": "Kinsale RFC",
+   "away": "Crosshaven RFC",
+   "venue": "Kinsale",
    "round": null
   },
   {
@@ -331,6 +315,14 @@
   },
   {
    "date": "2027-02-20",
+   "time": null,
+   "home": "TBC",
+   "away": "Skibbereen RFC",
+   "venue": "Skibbereen",
+   "round": null
+  },
+  {
+   "date": "2027-02-20",
    "time": "12:00",
    "home": "Crosshaven RFC",
    "away": "Bandon RFC",
@@ -461,6 +453,17 @@
    "awayTries": 0,
    "venue": "Tanner Park",
    "round": "3rd Round"
+  },
+  {
+   "date": "2026-11-15",
+   "home": "Clonakilty RFC",
+   "homeScore": 17,
+   "homeTries": 0,
+   "away": "Bandon RFC",
+   "awayScore": 17,
+   "awayTries": 0,
+   "venue": "The Vale",
+   "round": "2nd Round"
   }
  ]
 }

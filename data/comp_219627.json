@@ -91,14 +91,14 @@
  "fixtures": [
   {
    "date": "2026-11-21",
-   "time": "12:00",
+   "time": "12:30",
    "home": "Ballincollig RFC White",
    "away": "Cobh Pirates RFC",
    "venue": "Tanner Park",
    "round": null
   },
   {
-   "date": "2026-11-21",
+   "date": "2026-11-22",
    "time": "12:00",
    "home": "Highfield RFC",
    "away": "Midleton RFC",

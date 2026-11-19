@@ -8,16 +8,7 @@
  ],
  "tableColumns": [],
  "table": [],
- "fixtures": [
-  {
-   "date": "2026-11-14",
-   "time": "13:00",
-   "home": "Muskerry RFC",
-   "away": "Ballincollig RFC",
-   "venue": "Ballyanly",
-   "round": null
-  }
- ],
+ "fixtures": [],
  "results": [
   {
    "date": "2026-09-25",
