@@ -26,30 +26,44 @@
   {
    "pos": 0,
    "team": "Youghal RFC 2nd XV",
-   "pld": 3,
-   "w": 3,
+   "pld": 4,
+   "w": 4,
    "d": 0,
    "l": 0,
    "bp": null,
-   "pts": 15,
-   "f": 111,
-   "a": 34,
-   "diff": 77,
-   "tries": 16
+   "pts": 20,
+   "f": 140,
+   "a": 60,
+   "diff": 80,
+   "tries": 20
   },
   {
    "pos": 0,
    "team": "Muskerry RFC 2nd XV",
-   "pld": 3,
+   "pld": 4,
    "w": 2,
    "d": 1,
-   "l": 0,
+   "l": 1,
    "bp": null,
-   "pts": 12,
-   "f": 123,
-   "a": 79,
-   "diff": 44,
-   "tries": 19
+   "pts": 14,
+   "f": 149,
+   "a": 108,
+   "diff": 41,
+   "tries": 23
+  },
+  {
+   "pos": 0,
+   "team": "Mallow RFC 2nd XV",
+   "pld": 4,
+   "w": 2,
+   "d": 0,
+   "l": 2,
+   "bp": null,
+   "pts": 10,
+   "f": 91,
+   "a": 59,
+   "diff": 32,
+   "tries": 15
   },
   {
    "pos": 0,
@@ -81,17 +95,17 @@
   },
   {
    "pos": 0,
-   "team": "Mallow RFC 2nd XV",
+   "team": "Douglas RFC 2nd XV",
    "pld": 2,
    "w": 1,
    "d": 0,
    "l": 1,
    "bp": null,
-   "pts": 5,
-   "f": 38,
-   "a": 52,
-   "diff": -14,
-   "tries": 6
+   "pts": 4,
+   "f": 17,
+   "a": 38,
+   "diff": -21,
+   "tries": 3
   },
   {
    "pos": 0,
@@ -123,31 +137,17 @@
   },
   {
    "pos": 0,
-   "team": "Douglas RFC 2nd XV",
-   "pld": 1,
-   "w": 0,
-   "d": 0,
-   "l": 1,
-   "bp": null,
-   "pts": 0,
-   "f": 17,
-   "a": 38,
-   "diff": -21,
-   "tries": 3
-  },
-  {
-   "pos": 0,
    "team": "Fermoy RFC 2nd XV",
-   "pld": 1,
+   "pld": 2,
    "w": 0,
    "d": 0,
-   "l": 1,
+   "l": 2,
    "bp": null,
    "pts": 0,
-   "f": 12,
-   "a": 38,
-   "diff": -26,
-   "tries": 2
+   "f": 19,
+   "a": 91,
+   "diff": -72,
+   "tries": 3
   }
  ],
  "fixtures": [
@@ -157,7 +157,7 @@
    "home": "Douglas RFC 2nd XV",
    "away": "Mallow RFC 2nd XV",
    "venue": "Castletreasure",
-   "round": null
+   "round": "0th Round"
   },
   {
    "date": "2026-10-22",
@@ -181,22 +181,6 @@
    "home": "Carrigaline RFC 1st XV",
    "away": "Douglas RFC 2nd XV",
    "venue": "Carrigaline",
-   "round": null
-  },
-  {
-   "date": "2026-11-20",
-   "time": "19:30",
-   "home": "Mallow RFC 2nd XV",
-   "away": "Fermoy RFC 2nd XV",
-   "venue": "Fermoy",
-   "round": null
-  },
-  {
-   "date": "2026-11-20",
-   "time": "20:00",
-   "home": "Muskerry RFC 2nd XV",
-   "away": "Youghal RFC 2nd XV",
-   "venue": "Ballyanly",
    "round": null
   },
   {
@@ -448,6 +432,17 @@
   },
   {
    "date": "2026-11-13",
+   "home": "Cobh Pirates RFC 2nd XV",
+   "homeScore": 19,
+   "homeTries": 3,
+   "away": "Muskerry RFC 2nd XV",
+   "awayScore": 19,
+   "awayTries": 3,
+   "venue": "Cobh",
+   "round": null
+  },
+  {
+   "date": "2026-11-13",
    "home": "Douglas RFC 2nd XV",
    "homeScore": 17,
    "homeTries": 3,
@@ -458,14 +453,25 @@
    "round": null
   },
   {
-   "date": "2026-11-13",
-   "home": "Cobh Pirates RFC 2nd XV",
-   "homeScore": 19,
-   "homeTries": 3,
-   "away": "Muskerry RFC 2nd XV",
-   "awayScore": 19,
-   "awayTries": 3,
-   "venue": "Cobh",
+   "date": "2026-11-20",
+   "home": "Muskerry RFC 2nd XV",
+   "homeScore": 26,
+   "homeTries": 4,
+   "away": "Youghal RFC 2nd XV",
+   "awayScore": 29,
+   "awayTries": 4,
+   "venue": "Ballyanly",
+   "round": null
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Mallow RFC 2nd XV",
+   "homeScore": 53,
+   "homeTries": 9,
+   "away": "Fermoy RFC 2nd XV",
+   "awayScore": 7,
+   "awayTries": 1,
+   "venue": "Fermoy",
    "round": null
   }
  ]

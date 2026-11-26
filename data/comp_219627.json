@@ -33,13 +33,13 @@
   },
   {
    "pos": 0,
-   "team": "Midleton RFC",
-   "pld": 1,
-   "w": 1,
+   "team": "Cobh Pirates RFC",
+   "pld": 2,
+   "w": 2,
    "d": 0,
    "l": 0,
    "bp": null,
-   "pts": 4,
+   "pts": 8,
    "f": null,
    "a": null,
    "diff": null,
@@ -47,7 +47,7 @@
   },
   {
    "pos": 0,
-   "team": "Cobh Pirates RFC",
+   "team": "Midleton RFC",
    "pld": 1,
    "w": 1,
    "d": 0,
@@ -76,10 +76,10 @@
   {
    "pos": 0,
    "team": "Ballincollig RFC White",
-   "pld": 2,
+   "pld": 3,
    "w": 0,
    "d": 0,
-   "l": 2,
+   "l": 3,
    "bp": null,
    "pts": 0,
    "f": null,
@@ -90,16 +90,8 @@
  ],
  "fixtures": [
   {
-   "date": "2026-11-21",
+   "date": "2026-11-29",
    "time": "12:30",
-   "home": "Ballincollig RFC White",
-   "away": "Cobh Pirates RFC",
-   "venue": "Tanner Park",
-   "round": null
-  },
-  {
-   "date": "2026-11-22",
-   "time": "12:00",
    "home": "Highfield RFC",
    "away": "Midleton RFC",
    "venue": "Woodleigh Park",
@@ -182,6 +174,17 @@
    "awayTries": 2,
    "venue": "Crosshaven",
    "round": "2nd Round"
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Ballincollig RFC White",
+   "homeScore": 20,
+   "homeTries": 3,
+   "away": "Cobh Pirates RFC",
+   "awayScore": 22,
+   "awayTries": 4,
+   "venue": "Tanner Park",
+   "round": "4th Round"
   }
  ]
 }

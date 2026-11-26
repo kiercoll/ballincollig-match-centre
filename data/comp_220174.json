@@ -20,6 +20,20 @@
   {
    "pos": 0,
    "team": "Cork Constitution FC White",
+   "pld": 4,
+   "w": 4,
+   "d": 0,
+   "l": 0,
+   "bp": null,
+   "pts": 16,
+   "f": null,
+   "a": null,
+   "diff": null,
+   "tries": null
+  },
+  {
+   "pos": 0,
+   "team": "Crosshaven RFC",
    "pld": 3,
    "w": 3,
    "d": 0,
@@ -33,11 +47,11 @@
   },
   {
    "pos": 0,
-   "team": "Crosshaven RFC",
-   "pld": 2,
+   "team": "Skibbereen RFC",
+   "pld": 3,
    "w": 2,
    "d": 0,
-   "l": 0,
+   "l": 1,
    "bp": null,
    "pts": 8,
    "f": null,
@@ -47,27 +61,13 @@
   },
   {
    "pos": 0,
-   "team": "Skibbereen RFC",
-   "pld": 2,
-   "w": 1,
-   "d": 0,
-   "l": 1,
-   "bp": null,
-   "pts": 4,
-   "f": null,
-   "a": null,
-   "diff": null,
-   "tries": null
-  },
-  {
-   "pos": 0,
    "team": "Ballincollig RFC",
-   "pld": 3,
-   "w": 1,
+   "pld": 4,
+   "w": 2,
    "d": 0,
    "l": 2,
    "bp": null,
-   "pts": 4,
+   "pts": 8,
    "f": null,
    "a": null,
    "diff": null,
@@ -76,10 +76,10 @@
   {
    "pos": 0,
    "team": "Dolphin-Sundays Well",
-   "pld": 1,
+   "pld": 2,
    "w": 1,
    "d": 0,
-   "l": 0,
+   "l": 1,
    "bp": null,
    "pts": 4,
    "f": null,
@@ -90,26 +90,12 @@
   {
    "pos": 0,
    "team": "Kinsale RFC",
-   "pld": 2,
+   "pld": 3,
    "w": 1,
    "d": 0,
-   "l": 1,
+   "l": 2,
    "bp": null,
    "pts": 4,
-   "f": null,
-   "a": null,
-   "diff": null,
-   "tries": null
-  },
-  {
-   "pos": 0,
-   "team": "Bandon RFC",
-   "pld": 2,
-   "w": 0,
-   "d": 1,
-   "l": 1,
-   "bp": null,
-   "pts": 2,
    "f": null,
    "a": null,
    "diff": null,
@@ -131,11 +117,25 @@
   },
   {
    "pos": 0,
-   "team": "Highfield RFC",
+   "team": "Bandon RFC",
    "pld": 3,
    "w": 0,
+   "d": 1,
+   "l": 2,
+   "bp": null,
+   "pts": 2,
+   "f": null,
+   "a": null,
+   "diff": null,
+   "tries": null
+  },
+  {
+   "pos": 0,
+   "team": "Highfield RFC",
+   "pld": 4,
+   "w": 0,
    "d": 0,
-   "l": 3,
+   "l": 4,
    "bp": null,
    "pts": 0,
    "f": null,
@@ -146,35 +146,11 @@
  ],
  "fixtures": [
   {
-   "date": "2026-11-20",
-   "time": "18:00",
-   "home": "Cork Constitution FC White",
-   "away": "Dolphin-Sundays Well",
-   "venue": "Temple Hill",
-   "round": null
-  },
-  {
-   "date": "2026-11-20",
-   "time": "19:30",
-   "home": "Bandon RFC",
-   "away": "Ballincollig RFC",
-   "venue": "Bandon",
-   "round": null
-  },
-  {
-   "date": "2026-11-21",
+   "date": "2026-11-28",
    "time": "12:00",
-   "home": "Skibbereen RFC",
-   "away": "Highfield RFC",
-   "venue": "Skibbereen",
-   "round": null
-  },
-  {
-   "date": "2026-11-21",
-   "time": "14:30",
-   "home": "Kinsale RFC",
-   "away": "Crosshaven RFC",
-   "venue": "Kinsale",
+   "home": "Dolphin-Sundays Well",
+   "away": "Bandon RFC",
+   "venue": "Dolphin",
    "round": null
   },
   {
@@ -303,14 +279,6 @@
    "home": "TBC",
    "away": "Clonakilty RFC",
    "venue": "The Vale",
-   "round": null
-  },
-  {
-   "date": "2027-02-20",
-   "time": null,
-   "home": "TBC",
-   "away": "Dolphin-Sundays Well",
-   "venue": "Dolphin",
    "round": null
   },
   {
@@ -464,6 +432,50 @@
    "awayTries": 0,
    "venue": "The Vale",
    "round": "2nd Round"
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Bandon RFC",
+   "homeScore": 5,
+   "homeTries": 0,
+   "away": "Ballincollig RFC",
+   "awayScore": 33,
+   "awayTries": 0,
+   "venue": "Bandon",
+   "round": "4th Round"
+  },
+  {
+   "date": "2026-11-20",
+   "home": "Cork Constitution FC White",
+   "homeScore": 15,
+   "homeTries": 0,
+   "away": "Dolphin-Sundays Well",
+   "awayScore": 7,
+   "awayTries": 0,
+   "venue": "Temple Hill",
+   "round": "4th Round"
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Kinsale RFC",
+   "homeScore": 12,
+   "homeTries": 2,
+   "away": "Crosshaven RFC",
+   "awayScore": 31,
+   "awayTries": 5,
+   "venue": "Kinsale",
+   "round": "4th Round"
+  },
+  {
+   "date": "2026-11-21",
+   "home": "Skibbereen RFC",
+   "homeScore": 42,
+   "homeTries": 0,
+   "away": "Highfield RFC",
+   "awayScore": 29,
+   "awayTries": 0,
+   "venue": "Skibbereen",
+   "round": "4th Round"
   }
  ]
 }

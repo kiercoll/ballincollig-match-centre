@@ -47,6 +47,20 @@
   },
   {
    "pos": 0,
+   "team": "Muskerry RFC",
+   "pld": 5,
+   "w": 3,
+   "d": 0,
+   "l": 2,
+   "bp": null,
+   "pts": 12,
+   "f": null,
+   "a": null,
+   "diff": null,
+   "tries": null
+  },
+  {
+   "pos": 0,
    "team": "Highfield RFC",
    "pld": 5,
    "w": 2,
@@ -75,25 +89,11 @@
   },
   {
    "pos": 0,
-   "team": "Muskerry RFC",
-   "pld": 4,
-   "w": 2,
-   "d": 0,
-   "l": 2,
-   "bp": null,
-   "pts": 8,
-   "f": null,
-   "a": null,
-   "diff": null,
-   "tries": null
-  },
-  {
-   "pos": 0,
    "team": "Kanturk RFC",
-   "pld": 4,
+   "pld": 5,
    "w": 0,
    "d": 0,
-   "l": 4,
+   "l": 5,
    "bp": null,
    "pts": 0,
    "f": null,
@@ -102,16 +102,7 @@
    "tries": null
   }
  ],
- "fixtures": [
-  {
-   "date": "2026-11-19",
-   "time": "19:30",
-   "home": "Kanturk RFC",
-   "away": "Muskerry RFC",
-   "venue": "Kanturk",
-   "round": null
-  }
- ],
+ "fixtures": [],
  "results": [
   {
    "date": "2026-10-02",
@@ -266,6 +257,17 @@
    "awayTries": 3,
    "venue": "Ballyanly",
    "round": "5th Round"
+  },
+  {
+   "date": "2026-11-19",
+   "home": "Kanturk RFC",
+   "homeScore": 26,
+   "homeTries": 4,
+   "away": "Muskerry RFC",
+   "awayScore": 49,
+   "awayTries": 7,
+   "venue": "Kanturk",
+   "round": "2nd Round"
   }
  ]
 }
