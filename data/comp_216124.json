@@ -8,16 +8,7 @@
  ],
  "tableColumns": [],
  "table": [],
- "fixtures": [
-  {
-   "date": "2026-11-29",
-   "time": "15:00",
-   "home": "Ballincollig RFC",
-   "away": "Fermoy RFC",
-   "venue": "Tanner Park",
-   "round": null
-  }
- ],
+ "fixtures": [],
  "results": [
   {
    "date": "2026-09-25",
@@ -39,6 +30,17 @@
    "awayScore": 33,
    "awayTries": 0,
    "venue": "The Vale",
+   "round": null
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Ballincollig RFC",
+   "homeScore": 19,
+   "homeTries": 0,
+   "away": "Fermoy RFC",
+   "awayScore": 19,
+   "awayTries": 0,
+   "venue": "Tanner Park",
    "round": null
   }
  ],

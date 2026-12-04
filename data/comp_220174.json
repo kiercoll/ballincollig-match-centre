@@ -76,12 +76,12 @@
   {
    "pos": 0,
    "team": "Dolphin-Sundays Well",
-   "pld": 2,
-   "w": 1,
+   "pld": 3,
+   "w": 2,
    "d": 0,
    "l": 1,
    "bp": null,
-   "pts": 4,
+   "pts": 8,
    "f": null,
    "a": null,
    "diff": null,
@@ -118,10 +118,10 @@
   {
    "pos": 0,
    "team": "Bandon RFC",
-   "pld": 3,
+   "pld": 4,
    "w": 0,
    "d": 1,
-   "l": 2,
+   "l": 3,
    "bp": null,
    "pts": 2,
    "f": null,
@@ -146,32 +146,16 @@
  ],
  "fixtures": [
   {
-   "date": "2026-11-28",
-   "time": "12:00",
-   "home": "Dolphin-Sundays Well",
-   "away": "Bandon RFC",
-   "venue": "Dolphin",
-   "round": null
-  },
-  {
-   "date": "2026-12-05",
-   "time": "12:00",
+   "date": "2026-12-04",
+   "time": "19:30",
    "home": "Bandon RFC",
    "away": "Cork Constitution FC White",
    "venue": "Bandon",
    "round": null
   },
   {
-   "date": "2026-12-05",
-   "time": "12:00",
-   "home": "Dolphin-Sundays Well",
-   "away": "Ballincollig RFC",
-   "venue": "TBC",
-   "round": null
-  },
-  {
-   "date": "2026-12-05",
-   "time": "12:00",
+   "date": "2026-12-04",
+   "time": "20:00",
    "home": "Highfield RFC",
    "away": "Clonakilty RFC",
    "venue": "Woodleigh Park",
@@ -179,10 +163,18 @@
   },
   {
    "date": "2026-12-05",
-   "time": "12:00",
+   "time": "14:00",
    "home": "Kinsale RFC",
    "away": "Skibbereen RFC",
    "venue": "Kinsale",
+   "round": null
+  },
+  {
+   "date": "2026-12-05",
+   "time": "14:30",
+   "home": "Dolphin-Sundays Well",
+   "away": "Ballincollig RFC",
+   "venue": "Sundays Well",
    "round": null
   },
   {
@@ -476,6 +468,17 @@
    "awayTries": 0,
    "venue": "Skibbereen",
    "round": "4th Round"
+  },
+  {
+   "date": "2026-11-28",
+   "home": "Dolphin-Sundays Well",
+   "homeScore": 26,
+   "homeTries": 0,
+   "away": "Bandon RFC",
+   "awayScore": 0,
+   "awayTries": 0,
+   "venue": "Dolphin",
+   "round": "3rd Round"
   }
  ]
 }

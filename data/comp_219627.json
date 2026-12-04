@@ -19,11 +19,25 @@
  "table": [
   {
    "pos": 0,
-   "team": "Highfield RFC",
+   "team": "Midleton RFC",
    "pld": 2,
    "w": 2,
    "d": 0,
    "l": 0,
+   "bp": null,
+   "pts": 8,
+   "f": null,
+   "a": null,
+   "diff": null,
+   "tries": null
+  },
+  {
+   "pos": 0,
+   "team": "Highfield RFC",
+   "pld": 3,
+   "w": 2,
+   "d": 0,
+   "l": 1,
    "bp": null,
    "pts": 8,
    "f": null,
@@ -40,20 +54,6 @@
    "l": 0,
    "bp": null,
    "pts": 8,
-   "f": null,
-   "a": null,
-   "diff": null,
-   "tries": null
-  },
-  {
-   "pos": 0,
-   "team": "Midleton RFC",
-   "pld": 1,
-   "w": 1,
-   "d": 0,
-   "l": 0,
-   "bp": null,
-   "pts": 4,
    "f": null,
    "a": null,
    "diff": null,
@@ -89,14 +89,6 @@
   }
  ],
  "fixtures": [
-  {
-   "date": "2026-11-29",
-   "time": "12:30",
-   "home": "Highfield RFC",
-   "away": "Midleton RFC",
-   "venue": "Woodleigh Park",
-   "round": null
-  },
   {
    "date": "2026-12-19",
    "time": "12:00",
@@ -184,6 +176,17 @@
    "awayScore": 22,
    "awayTries": 4,
    "venue": "Tanner Park",
+   "round": "4th Round"
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Highfield RFC",
+   "homeScore": 12,
+   "homeTries": 2,
+   "away": "Midleton RFC",
+   "awayScore": 36,
+   "awayTries": 6,
+   "venue": "Woodleigh Park",
    "round": "4th Round"
   }
  ]

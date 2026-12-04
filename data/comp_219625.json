@@ -33,11 +33,25 @@
   },
   {
    "pos": 0,
-   "team": "Kanturk RFC",
+   "team": "Mallow RFC",
    "pld": 2,
    "w": 1,
    "d": 0,
    "l": 1,
+   "bp": null,
+   "pts": 4,
+   "f": null,
+   "a": null,
+   "diff": null,
+   "tries": null
+  },
+  {
+   "pos": 0,
+   "team": "Kanturk RFC",
+   "pld": 3,
+   "w": 1,
+   "d": 0,
+   "l": 2,
    "bp": null,
    "pts": 4,
    "f": null,
@@ -72,20 +86,6 @@
    "a": null,
    "diff": null,
    "tries": null
-  },
-  {
-   "pos": 0,
-   "team": "Mallow RFC",
-   "pld": 1,
-   "w": 0,
-   "d": 0,
-   "l": 1,
-   "bp": null,
-   "pts": 0,
-   "f": null,
-   "a": null,
-   "diff": null,
-   "tries": null
   }
  ],
  "fixtures": [
@@ -96,14 +96,6 @@
    "away": "Kanturk RFC",
    "venue": "Tanner Park",
    "round": "1st Round"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "11:00",
-   "home": "Kanturk RFC",
-   "away": "Mallow RFC",
-   "venue": "Kanturk",
-   "round": null
   },
   {
    "date": "2026-12-19",
@@ -181,6 +173,17 @@
    "awayScore": 17,
    "awayTries": 3,
    "venue": "Virgin Media Park",
+   "round": "4th Round"
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Kanturk RFC",
+   "homeScore": 15,
+   "homeTries": 3,
+   "away": "Mallow RFC",
+   "awayScore": 40,
+   "awayTries": 6,
+   "venue": "Kanturk",
    "round": "4th Round"
   }
  ]

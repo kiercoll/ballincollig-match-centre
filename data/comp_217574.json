@@ -10,35 +10,19 @@
  "table": [],
  "fixtures": [
   {
-   "date": "2026-11-29",
-   "time": "14:00",
-   "home": "Carrick on Suir RFC 1st XV",
-   "away": "Waterpark RFC 1st XV",
-   "venue": "Carrick-on-Suir",
-   "round": null
-  },
-  {
-   "date": "2026-11-29",
-   "time": "14:00",
+   "date": "2026-12-12",
+   "time": "17:30",
    "home": "Charleville and District RFC 1st XV",
    "away": "Thurles RFC 1st XV",
    "venue": "Charleville",
    "round": null
   },
   {
-   "date": "2026-11-29",
+   "date": "2026-12-20",
    "time": "14:00",
-   "home": "Muskerry RFC 1st XV",
+   "home": "Ennis RFC 1st XV",
    "away": "Killarney RFC 1st XV",
-   "venue": "Ballyanly",
-   "round": null
-  },
-  {
-   "date": "2026-11-29",
-   "time": "14:00",
-   "home": "St. Senans RFC 1st XV",
-   "away": "Ennis RFC 1st XV",
-   "venue": "Jimmy Slattery Park",
+   "venue": "Ennis",
    "round": null
   }
  ],
@@ -108,6 +92,39 @@
    "awayTries": 3,
    "venue": "Carrick-on-Suir",
    "round": "1st Round"
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Muskerry RFC 1st XV",
+   "homeScore": 19,
+   "homeTries": 3,
+   "away": "Killarney RFC 1st XV",
+   "awayScore": 36,
+   "awayTries": 6,
+   "venue": "Ballyanly",
+   "round": "2nd Round"
+  },
+  {
+   "date": "2026-11-29",
+   "home": "St. Senans RFC 1st XV",
+   "homeScore": 8,
+   "homeTries": 1,
+   "away": "Ennis RFC 1st XV",
+   "awayScore": 47,
+   "awayTries": 7,
+   "venue": "Jimmy Slattery Park",
+   "round": "2nd Round"
+  },
+  {
+   "date": "2026-11-29",
+   "home": "Carrick on Suir RFC 1st XV",
+   "homeScore": 30,
+   "homeTries": 4,
+   "away": "Waterpark RFC 1st XV",
+   "awayScore": 10,
+   "awayTries": 2,
+   "venue": "Carrick-on-Suir",
+   "round": "2nd Round"
   }
  ]
 }
