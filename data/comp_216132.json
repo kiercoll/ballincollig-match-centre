@@ -8,7 +8,24 @@
  ],
  "tableColumns": [],
  "table": [],
- "fixtures": [],
+ "fixtures": [
+  {
+   "date": "2026-12-13",
+   "time": "12:00",
+   "home": "Ballincollig RFC",
+   "away": "Bantry Bay-Skibbereen",
+   "venue": "Tanner Park",
+   "round": null
+  },
+  {
+   "date": "2027-01-02",
+   "time": "14:00",
+   "home": "Clonakilty RFC",
+   "away": "Ballincollig RFC",
+   "venue": "The Vale",
+   "round": null
+  }
+ ],
  "results": [
   {
    "date": "2026-09-13",

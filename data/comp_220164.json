@@ -127,23 +127,23 @@
   },
   {
    "date": "2026-12-12",
-   "time": "12:00",
-   "home": "Fermoy RFC",
-   "away": "Galbally-Mitchelstown",
-   "venue": "Fermoy",
-   "round": null
-  },
-  {
-   "date": "2026-12-12",
-   "time": "12:00",
+   "time": "14:30",
    "home": "Midleton RFC",
    "away": "Cobh Pirates RFC",
    "venue": "Towns Park",
    "round": null
   },
   {
-   "date": "2026-12-12",
-   "time": "12:00",
+   "date": "2026-12-13",
+   "time": "11:00",
+   "home": "Fermoy RFC",
+   "away": "Galbally-Mitchelstown",
+   "venue": "Fermoy",
+   "round": null
+  },
+  {
+   "date": "2026-12-13",
+   "time": "12:30",
    "home": "Youghal RFC",
    "away": "Ballincollig RFC",
    "venue": "Youghal",

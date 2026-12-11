@@ -20,18 +20,22 @@
   "TF",
   "TA",
   "TD",
+  "BP",
+  "BP T",
+  "BP L",
+  "Ded",
   "Pts"
  ],
  "table": [
   {
    "pos": 0,
    "team": "UL Bohemian RFC 2nd XV",
-   "pld": 4,
-   "w": 3,
+   "pld": 5,
+   "w": 4,
    "d": 0,
    "l": 1,
-   "bp": null,
-   "pts": 13,
+   "bp": 4,
+   "pts": 18,
    "f": 84,
    "a": 0,
    "diff": 84,
@@ -40,30 +44,44 @@
   {
    "pos": 0,
    "team": "Waterpark RFC 1st XV",
-   "pld": 3,
-   "w": 2,
+   "pld": 4,
+   "w": 3,
    "d": 0,
    "l": 1,
-   "bp": null,
-   "pts": 10,
-   "f": 63,
-   "a": 29,
-   "diff": 34,
-   "tries": 5
+   "bp": 4,
+   "pts": 16,
+   "f": 84,
+   "a": 41,
+   "diff": 43,
+   "tries": 12
+  },
+  {
+   "pos": 0,
+   "team": "Roaring Water Bay 1st XV",
+   "pld": 4,
+   "w": 2,
+   "d": 0,
+   "l": 2,
+   "bp": 1,
+   "pts": 9,
+   "f": 41,
+   "a": 120,
+   "diff": -79,
+   "tries": 7
   },
   {
    "pos": 0,
    "team": "Dungarvan RFC 1st XV",
-   "pld": 3,
+   "pld": 5,
    "w": 2,
    "d": 0,
-   "l": 1,
-   "bp": null,
-   "pts": 10,
-   "f": 62,
-   "a": 48,
-   "diff": 14,
-   "tries": 10
+   "l": 3,
+   "bp": 2,
+   "pts": 8,
+   "f": 74,
+   "a": 69,
+   "diff": 5,
+   "tries": 12
   },
   {
    "pos": 0,
@@ -72,8 +90,8 @@
    "w": 1,
    "d": 0,
    "l": 3,
-   "bp": null,
-   "pts": 6,
+   "bp": 2,
+   "pts": 4,
    "f": 39,
    "a": 69,
    "diff": -30,
@@ -82,30 +100,16 @@
   {
    "pos": 0,
    "team": "Ballincollig RFC 2nd XV",
-   "pld": 3,
+   "pld": 4,
    "w": 1,
    "d": 0,
-   "l": 2,
-   "bp": null,
-   "pts": 5,
-   "f": 50,
-   "a": 63,
-   "diff": -13,
-   "tries": 8
-  },
-  {
-   "pos": 0,
-   "team": "Roaring Water Bay 1st XV",
-   "pld": 3,
-   "w": 1,
-   "d": 0,
-   "l": 2,
-   "bp": null,
-   "pts": 5,
-   "f": 24,
-   "a": 113,
-   "diff": -89,
-   "tries": 4
+   "l": 3,
+   "bp": 1,
+   "pts": 3,
+   "f": 57,
+   "a": 80,
+   "diff": -23,
+   "tries": 9
   }
  ],
  "fixtures": [
@@ -128,38 +132,14 @@
   {
    "date": "2026-12-06",
    "time": "13:00",
-   "home": "Ballincollig RFC 2nd XV",
-   "away": "Roaring Water Bay 1st XV",
-   "venue": "Tanner Park",
-   "round": null
-  },
-  {
-   "date": "2026-12-06",
-   "time": "13:00",
-   "home": "Dungarvan RFC 1st XV",
-   "away": "Waterpark RFC 1st XV",
-   "venue": "Dungarvan",
-   "round": null
-  },
-  {
-   "date": "2026-12-06",
-   "time": "13:00",
    "home": "UL Bohemian RFC 2nd XV",
    "away": "Sundays Well RFC 1st XV",
    "venue": "Annacotty",
    "round": null
   },
   {
-   "date": "2026-12-13",
-   "time": "13:00",
-   "home": "Roaring Water Bay 1st XV",
-   "away": "Waterpark RFC 1st XV",
-   "venue": "Skibbereen",
-   "round": null
-  },
-  {
-   "date": "2026-12-13",
-   "time": "13:00",
+   "date": "2026-12-11",
+   "time": "19:30",
    "home": "Sundays Well RFC 1st XV",
    "away": "Ballincollig RFC 2nd XV",
    "venue": "Virgin Media Park",
@@ -167,10 +147,18 @@
   },
   {
    "date": "2026-12-13",
-   "time": "13:00",
+   "time": "13:45",
    "home": "UL Bohemian RFC 2nd XV",
    "away": "Dungarvan RFC 1st XV",
    "venue": "Annacotty",
+   "round": "0th Round"
+  },
+  {
+   "date": "2026-12-13",
+   "time": "14:00",
+   "home": "Roaring Water Bay 1st XV",
+   "away": "Waterpark RFC 1st XV",
+   "venue": "Bantry",
    "round": null
   },
   {
@@ -313,7 +301,7 @@
    "homeTries": 5,
    "away": "Waterpark RFC 1st XV",
    "awayScore": 28,
-   "awayTries": null,
+   "awayTries": 4,
    "venue": "Tanner Park",
    "round": null
   },
@@ -371,6 +359,28 @@
    "awayTries": 3,
    "venue": "Dungarvan",
    "round": null
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Ballincollig RFC 2nd XV",
+   "homeScore": 7,
+   "homeTries": 1,
+   "away": "Roaring Water Bay 1st XV",
+   "awayScore": 17,
+   "awayTries": 3,
+   "venue": "Tanner Park",
+   "round": null
+  },
+  {
+   "date": "2026-12-06",
+   "home": "Dungarvan RFC 1st XV",
+   "homeScore": 12,
+   "homeTries": 2,
+   "away": "Waterpark RFC 1st XV",
+   "awayScore": 21,
+   "awayTries": 3,
+   "venue": "Dungarvan",
+   "round": "0th Round"
   }
  ]
 }

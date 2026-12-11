@@ -92,17 +92,17 @@
   {
    "date": "2026-12-19",
    "time": "12:00",
-   "home": "Cobh Pirates RFC",
-   "away": "Midleton RFC",
-   "venue": "Cobh",
-   "round": null
-  },
-  {
-   "date": "2026-12-19",
-   "time": "12:00",
    "home": "Crosshaven/Cork Con",
    "away": "Ballincollig RFC White",
    "venue": "TBC",
+   "round": null
+  },
+  {
+   "date": "2026-12-20",
+   "time": "13:00",
+   "home": "Cobh Pirates RFC",
+   "away": "Midleton RFC",
+   "venue": "Cobh",
    "round": null
   },
   {
