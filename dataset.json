@@ -2,8 +2,8 @@
  "club": "Ballincollig RFC",
  "homeGround": "Tanner Park",
  "season": "2026/27",
- "generatedAt": "2026-12-11T02:57:52",
- "generatedDate": "2026-12-11",
+ "generatedAt": "2026-12-17T16:09:11",
+ "generatedDate": "2026-12-17",
  "source": "munsterrugby.sportlomo.com (the data engine behind munsterrugby.ie domestic fixtures & results)",
  "teams": [
   {
@@ -38,102 +38,14 @@
     }
    ],
    "record": {
-    "p": 11,
-    "w": 6,
+    "p": 12,
+    "w": 7,
     "d": 1,
     "l": 4,
-    "pf": 297,
-    "pa": 223
+    "pf": 316,
+    "pa": 236
    },
    "fixtures": [
-    {
-     "date": "2026-12-13",
-     "time": "14:00",
-     "comp": "South - O'Neill Cup",
-     "compId": "216436",
-     "compUrl": "https://munsterrugby.sportlomo.com/league-diagram/216436/",
-     "ourTeam": "Ballincollig RFC 1st XV",
-     "opponent": "Muskerry RFC 1st XV",
-     "venue": "Virgin Media Park",
-     "home": false,
-     "round": null,
-     "rating": {
-      "band": "red",
-      "score": -0.432,
-      "confidence": "high",
-      "signals": [
-       {
-        "label": "Common opponents",
-        "weight": 0.45,
-        "value": -0.339,
-        "detail": "6 shared opponent(s), average margin swing -10 pts"
-       },
-       {
-        "label": "Recent form",
-        "weight": 0.2,
-        "value": -0.607,
-        "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 4W-0D-1L (+18 avg over 5)"
-       },
-       {
-        "label": "Venue",
-        "weight": 0.1,
-        "value": -0.5,
-        "detail": "Away at Virgin Media Park"
-       }
-      ],
-      "commonOpponents": [
-       {
-        "opponent": "Charleville and District RFC 1st XV",
-        "ballincolligMargin": -1,
-        "opponentMargin": 30,
-        "diff": -31,
-        "ballincolligScore": "19-20",
-        "opponentScore": "47-17"
-       },
-       {
-        "opponent": "Fermoy RFC 1st XV",
-        "ballincolligMargin": 27,
-        "opponentMargin": 35,
-        "diff": -8,
-        "ballincolligScore": "41-14",
-        "opponentScore": "52-17"
-       },
-       {
-        "opponent": "Waterpark RFC 1st XV",
-        "ballincolligMargin": 8,
-        "opponentMargin": 8,
-        "diff": 0,
-        "ballincolligScore": "34-26",
-        "opponentScore": "8-0"
-       },
-       {
-        "opponent": "Tralee RFC 1st XV",
-        "ballincolligMargin": 9,
-        "opponentMargin": 24,
-        "diff": -15,
-        "ballincolligScore": "31-22",
-        "opponentScore": "57-33"
-       },
-       {
-        "opponent": "Carrick on Suir RFC 1st XV",
-        "ballincolligMargin": 21,
-        "opponentMargin": 42,
-        "diff": -21,
-        "ballincolligScore": "31-10",
-        "opponentScore": "45-3"
-       },
-       {
-        "opponent": "Castleisland RFC 1st XV",
-        "ballincolligMargin": 40,
-        "opponentMargin": 26,
-        "diff": 14,
-        "ballincolligScore": "47-7",
-        "opponentScore": "36-10"
-       }
-      ],
-      "summary": "A hard one. Expect to be underdogs."
-     }
-    },
     {
      "date": "2027-01-10",
      "time": "14:30",
@@ -147,7 +59,7 @@
      "round": null,
      "rating": {
       "band": "yellow",
-      "score": 0.129,
+      "score": 0.151,
       "confidence": "high",
       "signals": [
        {
@@ -165,8 +77,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.893,
-        "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 1W-0D-4L (-27 avg over 5)"
+        "value": 1,
+        "detail": "Ballincollig 3W-1D-1L (+4 avg over 5), opponent 1W-0D-4L (-27 avg over 5)"
        },
        {
         "label": "Venue",
@@ -209,7 +121,7 @@
      "round": null,
      "rating": {
       "band": "green",
-      "score": 0.353,
+      "score": 0.381,
       "confidence": "high",
       "signals": [
        {
@@ -227,8 +139,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.3,
-        "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 2W-0D-3L (-9 avg over 5)"
+        "value": 0.44,
+        "detail": "Ballincollig 3W-1D-1L (+4 avg over 5), opponent 2W-0D-3L (-9 avg over 5)"
        },
        {
         "label": "Venue",
@@ -279,7 +191,7 @@
      "round": null,
      "rating": {
       "band": "red",
-      "score": -0.497,
+      "score": -0.487,
       "confidence": "high",
       "signals": [
        {
@@ -297,8 +209,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -1,
-        "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 5W-0D-0L (+33 avg over 5)"
+        "value": -0.953,
+        "detail": "Ballincollig 3W-1D-1L (+4 avg over 5), opponent 5W-0D-0L (+33 avg over 5)"
        },
        {
         "label": "Venue",
@@ -357,7 +269,7 @@
      "round": null,
      "rating": {
       "band": "yellow",
-      "score": -0.002,
+      "score": 0.026,
       "confidence": "high",
       "signals": [
        {
@@ -375,8 +287,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.493,
-        "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 1W-0D-4L (-15 avg over 5)"
+        "value": 0.633,
+        "detail": "Ballincollig 3W-1D-1L (+4 avg over 5), opponent 1W-0D-4L (-15 avg over 5)"
        },
        {
         "label": "Venue",
@@ -435,14 +347,14 @@
      "round": null,
      "rating": {
       "band": "red",
-      "score": -0.307,
+      "score": -0.231,
       "confidence": "high",
       "signals": [
        {
         "label": "Common opponents",
         "weight": 0.45,
-        "value": -0.107,
-        "detail": "5 shared opponent(s), average margin swing -3 pts"
+        "value": 0.02,
+        "detail": "5 shared opponent(s), average margin swing +1 pts"
        },
        {
         "label": "League form",
@@ -453,8 +365,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -1,
-        "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 5W-0D-0L (+31 avg over 5)"
+        "value": -0.907,
+        "detail": "Ballincollig 3W-1D-1L (+4 avg over 5), opponent 5W-0D-0L (+32 avg over 5)"
        },
        {
         "label": "Venue",
@@ -467,10 +379,10 @@
        {
         "opponent": "Charleville and District RFC 1st XV",
         "ballincolligMargin": -1,
-        "opponentMargin": 49,
-        "diff": -50,
+        "opponentMargin": 30,
+        "diff": -31,
         "ballincolligScore": "19-20",
-        "opponentScore": "57-8"
+        "opponentScore": "45-15"
        },
        {
         "opponent": "Fermoy RFC 1st XV",
@@ -521,7 +433,7 @@
      "round": null,
      "rating": {
       "band": "yellow",
-      "score": -0.047,
+      "score": -0.019,
       "confidence": "high",
       "signals": [
        {
@@ -539,8 +451,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.453,
-        "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 4W-0D-1L (+14 avg over 5)"
+        "value": -0.313,
+        "detail": "Ballincollig 3W-1D-1L (+4 avg over 5), opponent 4W-0D-1L (+14 avg over 5)"
        },
        {
         "label": "Venue",
@@ -550,6 +462,14 @@
        }
       ],
       "commonOpponents": [
+       {
+        "opponent": "Muskerry RFC 1st XV",
+        "ballincolligMargin": -2,
+        "opponentMargin": 17,
+        "diff": -19,
+        "ballincolligScore": "31-33",
+        "opponentScore": "36-19"
+       },
        {
         "opponent": "Charleville and District RFC 1st XV",
         "ballincolligMargin": -1,
@@ -589,14 +509,6 @@
         "diff": 7,
         "ballincolligScore": "31-10",
         "opponentScore": "29-15"
-       },
-       {
-        "opponent": "Muskerry RFC 1st XV",
-        "ballincolligMargin": -2,
-        "opponentMargin": 17,
-        "diff": -19,
-        "ballincolligScore": "31-33",
-        "opponentScore": "36-19"
        }
       ],
       "summary": "Line ball. Could go either way."
@@ -604,6 +516,22 @@
     }
    ],
    "results": [
+    {
+     "date": "2026-12-13",
+     "comp": "South - O'Neill Cup",
+     "compId": "216436",
+     "compUrl": "https://munsterrugby.sportlomo.com/league-diagram/216436/",
+     "ourTeam": "Ballincollig RFC 1st XV",
+     "opponent": "Muskerry RFC 1st XV",
+     "pf": 19,
+     "pa": 13,
+     "triesFor": 3,
+     "triesAgainst": 2,
+     "venue": "Virgin Media Park",
+     "home": false,
+     "round": "4th Round",
+     "outcome": "W"
+    },
     {
      "date": "2026-12-06",
      "comp": "Junior League Division 2",
@@ -1140,7 +1068,7 @@
      "nextMeeting": null,
      "rating": {
       "band": "green",
-      "score": 0.249,
+      "score": 0.28,
       "confidence": "high",
       "signals": [
        {
@@ -1158,11 +1086,19 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.14,
-        "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 4W-0D-1L (+4 avg over 5)"
+        "value": 0.0,
+        "detail": "Ballincollig 3W-1D-1L (+4 avg over 5), opponent 4W-0D-1L (+4 avg over 5)"
        }
       ],
       "commonOpponents": [
+       {
+        "opponent": "Muskerry RFC 1st XV",
+        "ballincolligMargin": -2,
+        "opponentMargin": -42,
+        "diff": 40,
+        "ballincolligScore": "31-33",
+        "opponentScore": "3-45"
+       },
        {
         "opponent": "Waterpark RFC 1st XV",
         "ballincolligMargin": 8,
@@ -1178,14 +1114,6 @@
         "diff": -11,
         "ballincolligScore": "31-22",
         "opponentScore": "37-17"
-       },
-       {
-        "opponent": "Muskerry RFC 1st XV",
-        "ballincolligMargin": -2,
-        "opponentMargin": -42,
-        "diff": 40,
-        "ballincolligScore": "31-33",
-        "opponentScore": "3-45"
        },
        {
         "opponent": "Castleisland RFC 1st XV",
@@ -1321,7 +1249,7 @@
      "nextMeeting": null,
      "rating": {
       "band": "green",
-      "score": 0.892,
+      "score": 0.923,
       "confidence": "high",
       "signals": [
        {
@@ -1339,11 +1267,19 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.693,
-        "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 0W-0D-5L (-21 avg over 5)"
+        "value": 0.833,
+        "detail": "Ballincollig 3W-1D-1L (+4 avg over 5), opponent 0W-0D-5L (-21 avg over 5)"
        }
       ],
       "commonOpponents": [
+       {
+        "opponent": "Muskerry RFC 1st XV",
+        "ballincolligMargin": -2,
+        "opponentMargin": -26,
+        "diff": 24,
+        "ballincolligScore": "31-33",
+        "opponentScore": "10-36"
+       },
        {
         "opponent": "Waterpark RFC 1st XV",
         "ballincolligMargin": 8,
@@ -1367,14 +1303,6 @@
         "diff": 43,
         "ballincolligScore": "31-10",
         "opponentScore": "12-34"
-       },
-       {
-        "opponent": "Muskerry RFC 1st XV",
-        "ballincolligMargin": -2,
-        "opponentMargin": -26,
-        "diff": 24,
-        "ballincolligScore": "31-33",
-        "opponentScore": "10-36"
        }
       ],
       "summary": "Ballincollig should be favourites."
@@ -1401,14 +1329,28 @@
      },
      "form": {
       "played": 5,
-      "w": 2,
+      "w": 1,
       "d": 0,
-      "l": 3,
-      "pf": 93,
-      "pa": 129,
-      "avgMargin": -7.2,
-      "winRate": 0.4,
+      "l": 4,
+      "pf": 80,
+      "pa": 174,
+      "avgMargin": -18.8,
+      "winRate": 0.2,
       "last5": [
+       {
+        "team": "Charleville and District RFC 1st XV",
+        "opponent": "Thurles RFC 1st XV",
+        "oppKey": "thurles rfc 1st xv",
+        "pf": 15,
+        "pa": 45,
+        "margin": -30,
+        "outcome": "L",
+        "date": "2026-12-12",
+        "venue": "Charleville",
+        "comp": "Junior Clubs Challenge Shield",
+        "compId": "217574",
+        "home": false
+       },
        {
         "team": "Charleville and District RFC 1st XV",
         "opponent": "Ballincollig RFC 1st XV",
@@ -1464,20 +1406,6 @@
         "comp": "Junior League Division 2",
         "compId": "216454",
         "home": false
-       },
-       {
-        "team": "Charleville and District RFC 1st XV",
-        "opponent": "Tralee RFC 1st XV",
-        "oppKey": "tralee rfc 1st xv",
-        "pf": 28,
-        "pa": 0,
-        "margin": 28,
-        "outcome": "W",
-        "date": "2026-10-18",
-        "venue": "Tralee",
-        "comp": "Junior Clubs Challenge Shield",
-        "compId": "217574",
-        "home": false
        }
       ]
      },
@@ -1502,7 +1430,7 @@
      "nextMeeting": null,
      "rating": {
       "band": "green",
-      "score": 0.318,
+      "score": 0.435,
       "confidence": "high",
       "signals": [
        {
@@ -1520,19 +1448,11 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.247,
-        "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 2W-0D-3L (-7 avg over 5)"
+        "value": 0.773,
+        "detail": "Ballincollig 3W-1D-1L (+4 avg over 5), opponent 1W-0D-4L (-19 avg over 5)"
        }
       ],
       "commonOpponents": [
-       {
-        "opponent": "Tralee RFC 1st XV",
-        "ballincolligMargin": 9,
-        "opponentMargin": 28,
-        "diff": -19,
-        "ballincolligScore": "31-22",
-        "opponentScore": "28-0"
-       },
        {
         "opponent": "Muskerry RFC 1st XV",
         "ballincolligMargin": -2,
@@ -1540,6 +1460,14 @@
         "diff": 28,
         "ballincolligScore": "31-33",
         "opponentScore": "17-47"
+       },
+       {
+        "opponent": "Tralee RFC 1st XV",
+        "ballincolligMargin": 9,
+        "opponentMargin": 28,
+        "diff": -19,
+        "ballincolligScore": "31-22",
+        "opponentScore": "28-0"
        }
       ],
       "summary": "Ballincollig should be favourites."
@@ -1660,7 +1588,7 @@
       "round": null,
       "rating": {
        "band": "green",
-       "score": 0.353,
+       "score": 0.381,
        "confidence": "high",
        "signals": [
         {
@@ -1678,8 +1606,8 @@
         {
          "label": "Recent form",
          "weight": 0.2,
-         "value": 0.3,
-         "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 2W-0D-3L (-9 avg over 5)"
+         "value": 0.44,
+         "detail": "Ballincollig 3W-1D-1L (+4 avg over 5), opponent 2W-0D-3L (-9 avg over 5)"
         },
         {
          "label": "Venue",
@@ -1719,7 +1647,7 @@
      },
      "rating": {
       "band": "green",
-      "score": 0.353,
+      "score": 0.381,
       "confidence": "high",
       "signals": [
        {
@@ -1737,8 +1665,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.3,
-        "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 2W-0D-3L (-9 avg over 5)"
+        "value": 0.44,
+        "detail": "Ballincollig 3W-1D-1L (+4 avg over 5), opponent 2W-0D-3L (-9 avg over 5)"
        },
        {
         "label": "Venue",
@@ -1891,7 +1819,7 @@
       "round": null,
       "rating": {
        "band": "red",
-       "score": -0.497,
+       "score": -0.487,
        "confidence": "high",
        "signals": [
         {
@@ -1909,8 +1837,8 @@
         {
          "label": "Recent form",
          "weight": 0.2,
-         "value": -1,
-         "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 5W-0D-0L (+33 avg over 5)"
+         "value": -0.953,
+         "detail": "Ballincollig 3W-1D-1L (+4 avg over 5), opponent 5W-0D-0L (+33 avg over 5)"
         },
         {
          "label": "Venue",
@@ -1958,7 +1886,7 @@
      },
      "rating": {
       "band": "red",
-      "score": -0.497,
+      "score": -0.487,
       "confidence": "high",
       "signals": [
        {
@@ -1976,8 +1904,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -1,
-        "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 5W-0D-0L (+33 avg over 5)"
+        "value": -0.953,
+        "detail": "Ballincollig 3W-1D-1L (+4 avg over 5), opponent 5W-0D-0L (+33 avg over 5)"
        },
        {
         "label": "Venue",
@@ -2161,7 +2089,7 @@
      "nextMeeting": null,
      "rating": {
       "band": "green",
-      "score": 0.855,
+      "score": 0.886,
       "confidence": "high",
       "signals": [
        {
@@ -2179,8 +2107,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.66,
-        "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 0W-1D-4L (-20 avg over 5)"
+        "value": 0.8,
+        "detail": "Ballincollig 3W-1D-1L (+4 avg over 5), opponent 0W-1D-4L (-20 avg over 5)"
        }
       ],
       "commonOpponents": [
@@ -2311,7 +2239,7 @@
       "round": null,
       "rating": {
        "band": "yellow",
-       "score": -0.047,
+       "score": -0.019,
        "confidence": "high",
        "signals": [
         {
@@ -2329,8 +2257,8 @@
         {
          "label": "Recent form",
          "weight": 0.2,
-         "value": -0.453,
-         "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 4W-0D-1L (+14 avg over 5)"
+         "value": -0.313,
+         "detail": "Ballincollig 3W-1D-1L (+4 avg over 5), opponent 4W-0D-1L (+14 avg over 5)"
         },
         {
          "label": "Venue",
@@ -2340,6 +2268,14 @@
         }
        ],
        "commonOpponents": [
+        {
+         "opponent": "Muskerry RFC 1st XV",
+         "ballincolligMargin": -2,
+         "opponentMargin": 17,
+         "diff": -19,
+         "ballincolligScore": "31-33",
+         "opponentScore": "36-19"
+        },
         {
          "opponent": "Charleville and District RFC 1st XV",
          "ballincolligMargin": -1,
@@ -2379,14 +2315,6 @@
          "diff": 7,
          "ballincolligScore": "31-10",
          "opponentScore": "29-15"
-        },
-        {
-         "opponent": "Muskerry RFC 1st XV",
-         "ballincolligMargin": -2,
-         "opponentMargin": 17,
-         "diff": -19,
-         "ballincolligScore": "31-33",
-         "opponentScore": "36-19"
         }
        ],
        "summary": "Line ball. Could go either way."
@@ -2394,7 +2322,7 @@
      },
      "rating": {
       "band": "yellow",
-      "score": -0.047,
+      "score": -0.019,
       "confidence": "high",
       "signals": [
        {
@@ -2412,8 +2340,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.453,
-        "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 4W-0D-1L (+14 avg over 5)"
+        "value": -0.313,
+        "detail": "Ballincollig 3W-1D-1L (+4 avg over 5), opponent 4W-0D-1L (+14 avg over 5)"
        },
        {
         "label": "Venue",
@@ -2423,6 +2351,14 @@
        }
       ],
       "commonOpponents": [
+       {
+        "opponent": "Muskerry RFC 1st XV",
+        "ballincolligMargin": -2,
+        "opponentMargin": 17,
+        "diff": -19,
+        "ballincolligScore": "31-33",
+        "opponentScore": "36-19"
+       },
        {
         "opponent": "Charleville and District RFC 1st XV",
         "ballincolligMargin": -1,
@@ -2462,14 +2398,6 @@
         "diff": 7,
         "ballincolligScore": "31-10",
         "opponentScore": "29-15"
-       },
-       {
-        "opponent": "Muskerry RFC 1st XV",
-        "ballincolligMargin": -2,
-        "opponentMargin": 17,
-        "diff": -19,
-        "ballincolligScore": "31-33",
-        "opponentScore": "36-19"
        }
       ],
       "summary": "Line ball. Could go either way."
@@ -2526,19 +2454,19 @@
      ],
      "nextMeeting": null,
      "rating": {
-      "band": "yellow",
-      "score": 0.073,
+      "band": "green",
+      "score": 0.213,
       "confidence": "low",
       "signals": [
        {
         "label": "Recent form",
         "weight": 0.067,
-        "value": 0.073,
-        "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 0W-0D-1L (-2 avg over 1)"
+        "value": 0.213,
+        "detail": "Ballincollig 3W-1D-1L (+4 avg over 5), opponent 0W-0D-1L (-2 avg over 1)"
        }
       ],
       "commonOpponents": [],
-      "summary": "Line ball. Could go either way. Based on limited data so far."
+      "summary": "Ballincollig should be favourites. Based on limited data so far."
      }
     },
     {
@@ -2562,14 +2490,28 @@
      },
      "form": {
       "played": 5,
-      "w": 4,
+      "w": 3,
       "d": 0,
-      "l": 1,
-      "pf": 181,
-      "pa": 89,
-      "avgMargin": 18.4,
-      "winRate": 0.8,
+      "l": 2,
+      "pf": 149,
+      "pa": 105,
+      "avgMargin": 8.8,
+      "winRate": 0.6,
       "last5": [
+       {
+        "team": "Muskerry RFC 1st XV",
+        "opponent": "Ballincollig RFC 1st XV",
+        "oppKey": "ballincollig rfc 1st xv",
+        "pf": 13,
+        "pa": 19,
+        "margin": -6,
+        "outcome": "L",
+        "date": "2026-12-13",
+        "venue": "Virgin Media Park",
+        "comp": "South - O'Neill Cup",
+        "compId": "216436",
+        "home": false
+       },
        {
         "team": "Muskerry RFC 1st XV",
         "opponent": "Fermoy RFC 1st XV",
@@ -2625,24 +2567,26 @@
         "comp": "Junior League Division 2",
         "compId": "216454",
         "home": false
-       },
-       {
-        "team": "Muskerry RFC 1st XV",
-        "opponent": "Carrick on Suir RFC 1st XV",
-        "oppKey": "carrick on suir rfc 1st xv",
-        "pf": 45,
-        "pa": 3,
-        "margin": 42,
-        "outcome": "W",
-        "date": "2026-11-01",
-        "venue": "Carrick-on-Suir",
-        "comp": "Junior League Division 2",
-        "compId": "216454",
-        "home": false
        }
       ]
      },
      "headToHead": [
+      {
+       "date": "2026-12-13",
+       "comp": "South - O'Neill Cup",
+       "compId": "216436",
+       "compUrl": "https://munsterrugby.sportlomo.com/league-diagram/216436/",
+       "ourTeam": "Ballincollig RFC 1st XV",
+       "opponent": "Muskerry RFC 1st XV",
+       "pf": 19,
+       "pa": 13,
+       "triesFor": 3,
+       "triesAgainst": 2,
+       "venue": "Virgin Media Park",
+       "home": false,
+       "round": "4th Round",
+       "outcome": "W"
+      },
       {
        "date": "2026-10-04",
        "comp": "Junior League Division 2",
@@ -2660,97 +2604,10 @@
        "outcome": "L"
       }
      ],
-     "nextMeeting": {
-      "date": "2026-12-13",
-      "time": "14:00",
-      "comp": "South - O'Neill Cup",
-      "compId": "216436",
-      "compUrl": "https://munsterrugby.sportlomo.com/league-diagram/216436/",
-      "ourTeam": "Ballincollig RFC 1st XV",
-      "opponent": "Muskerry RFC 1st XV",
-      "venue": "Virgin Media Park",
-      "home": false,
-      "round": null,
-      "rating": {
-       "band": "red",
-       "score": -0.432,
-       "confidence": "high",
-       "signals": [
-        {
-         "label": "Common opponents",
-         "weight": 0.45,
-         "value": -0.339,
-         "detail": "6 shared opponent(s), average margin swing -10 pts"
-        },
-        {
-         "label": "Recent form",
-         "weight": 0.2,
-         "value": -0.607,
-         "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 4W-0D-1L (+18 avg over 5)"
-        },
-        {
-         "label": "Venue",
-         "weight": 0.1,
-         "value": -0.5,
-         "detail": "Away at Virgin Media Park"
-        }
-       ],
-       "commonOpponents": [
-        {
-         "opponent": "Charleville and District RFC 1st XV",
-         "ballincolligMargin": -1,
-         "opponentMargin": 30,
-         "diff": -31,
-         "ballincolligScore": "19-20",
-         "opponentScore": "47-17"
-        },
-        {
-         "opponent": "Fermoy RFC 1st XV",
-         "ballincolligMargin": 27,
-         "opponentMargin": 35,
-         "diff": -8,
-         "ballincolligScore": "41-14",
-         "opponentScore": "52-17"
-        },
-        {
-         "opponent": "Waterpark RFC 1st XV",
-         "ballincolligMargin": 8,
-         "opponentMargin": 8,
-         "diff": 0,
-         "ballincolligScore": "34-26",
-         "opponentScore": "8-0"
-        },
-        {
-         "opponent": "Tralee RFC 1st XV",
-         "ballincolligMargin": 9,
-         "opponentMargin": 24,
-         "diff": -15,
-         "ballincolligScore": "31-22",
-         "opponentScore": "57-33"
-        },
-        {
-         "opponent": "Carrick on Suir RFC 1st XV",
-         "ballincolligMargin": 21,
-         "opponentMargin": 42,
-         "diff": -21,
-         "ballincolligScore": "31-10",
-         "opponentScore": "45-3"
-        },
-        {
-         "opponent": "Castleisland RFC 1st XV",
-         "ballincolligMargin": 40,
-         "opponentMargin": 26,
-         "diff": 14,
-         "ballincolligScore": "47-7",
-         "opponentScore": "36-10"
-        }
-       ],
-       "summary": "A hard one. Expect to be underdogs."
-      }
-     },
+     "nextMeeting": null,
      "rating": {
       "band": "red",
-      "score": -0.432,
+      "score": -0.262,
       "confidence": "high",
       "signals": [
        {
@@ -2760,16 +2617,16 @@
         "detail": "6 shared opponent(s), average margin swing -10 pts"
        },
        {
-        "label": "Recent form",
-        "weight": 0.2,
-        "value": -0.607,
-        "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 4W-0D-1L (+18 avg over 5)"
+        "label": "League form",
+        "weight": 0.25,
+        "value": -0.214,
+        "detail": "3.6 vs 4.4 league points per game"
        },
        {
-        "label": "Venue",
-        "weight": 0.1,
-        "value": -0.5,
-        "detail": "Away at Virgin Media Park"
+        "label": "Recent form",
+        "weight": 0.2,
+        "value": -0.147,
+        "detail": "Ballincollig 3W-1D-1L (+4 avg over 5), opponent 3W-0D-2L (+9 avg over 5)"
        }
       ],
       "commonOpponents": [
@@ -2877,14 +2734,14 @@
      "nextMeeting": null,
      "rating": {
       "band": "red",
-      "score": -0.493,
+      "score": -0.353,
       "confidence": "low",
       "signals": [
        {
         "label": "Recent form",
         "weight": 0.067,
-        "value": -0.493,
-        "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 1W-0D-0L (+15 avg over 1)"
+        "value": -0.353,
+        "detail": "Ballincollig 3W-1D-1L (+4 avg over 5), opponent 1W-0D-0L (+15 avg over 1)"
        }
       ],
       "commonOpponents": [],
@@ -3006,7 +2863,7 @@
       "round": null,
       "rating": {
        "band": "yellow",
-       "score": 0.129,
+       "score": 0.151,
        "confidence": "high",
        "signals": [
         {
@@ -3024,8 +2881,8 @@
         {
          "label": "Recent form",
          "weight": 0.2,
-         "value": 0.893,
-         "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 1W-0D-4L (-27 avg over 5)"
+         "value": 1,
+         "detail": "Ballincollig 3W-1D-1L (+4 avg over 5), opponent 1W-0D-4L (-27 avg over 5)"
         },
         {
          "label": "Venue",
@@ -3057,7 +2914,7 @@
      },
      "rating": {
       "band": "yellow",
-      "score": 0.129,
+      "score": 0.151,
       "confidence": "high",
       "signals": [
        {
@@ -3075,8 +2932,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.893,
-        "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 1W-0D-4L (-27 avg over 5)"
+        "value": 1,
+        "detail": "Ballincollig 3W-1D-1L (+4 avg over 5), opponent 1W-0D-4L (-27 avg over 5)"
        },
        {
         "label": "Venue",
@@ -3130,11 +2987,25 @@
       "w": 5,
       "d": 0,
       "l": 0,
-      "pf": 220,
-      "pa": 64,
-      "avgMargin": 31.2,
+      "pf": 237,
+      "pa": 79,
+      "avgMargin": 31.6,
       "winRate": 1.0,
       "last5": [
+       {
+        "team": "Thurles RFC 1st XV",
+        "opponent": "Charleville and District RFC 1st XV",
+        "oppKey": "charleville and district rfc 1st xv",
+        "pf": 45,
+        "pa": 15,
+        "margin": 30,
+        "outcome": "W",
+        "date": "2026-12-12",
+        "venue": "Charleville",
+        "comp": "Junior Clubs Challenge Shield",
+        "compId": "217574",
+        "home": false
+       },
        {
         "team": "Thurles RFC 1st XV",
         "opponent": "Cobh Pirates RFC 1st XV",
@@ -3190,20 +3061,6 @@
         "comp": "Junior League Division 2",
         "compId": "216454",
         "home": false
-       },
-       {
-        "team": "Thurles RFC 1st XV",
-        "opponent": "Fermoy RFC 1st XV",
-        "oppKey": "fermoy rfc 1st xv",
-        "pf": 28,
-        "pa": 0,
-        "margin": 28,
-        "outcome": "W",
-        "date": "2026-10-18",
-        "venue": "Thurles",
-        "comp": "Junior Clubs Challenge Shield",
-        "compId": "217574",
-        "home": false
        }
       ]
      },
@@ -3221,14 +3078,14 @@
       "round": null,
       "rating": {
        "band": "red",
-       "score": -0.307,
+       "score": -0.231,
        "confidence": "high",
        "signals": [
         {
          "label": "Common opponents",
          "weight": 0.45,
-         "value": -0.107,
-         "detail": "5 shared opponent(s), average margin swing -3 pts"
+         "value": 0.02,
+         "detail": "5 shared opponent(s), average margin swing +1 pts"
         },
         {
          "label": "League form",
@@ -3239,8 +3096,8 @@
         {
          "label": "Recent form",
          "weight": 0.2,
-         "value": -1,
-         "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 5W-0D-0L (+31 avg over 5)"
+         "value": -0.907,
+         "detail": "Ballincollig 3W-1D-1L (+4 avg over 5), opponent 5W-0D-0L (+32 avg over 5)"
         },
         {
          "label": "Venue",
@@ -3253,10 +3110,10 @@
         {
          "opponent": "Charleville and District RFC 1st XV",
          "ballincolligMargin": -1,
-         "opponentMargin": 49,
-         "diff": -50,
+         "opponentMargin": 30,
+         "diff": -31,
          "ballincolligScore": "19-20",
-         "opponentScore": "57-8"
+         "opponentScore": "45-15"
         },
         {
          "opponent": "Fermoy RFC 1st XV",
@@ -3296,14 +3153,14 @@
      },
      "rating": {
       "band": "red",
-      "score": -0.307,
+      "score": -0.231,
       "confidence": "high",
       "signals": [
        {
         "label": "Common opponents",
         "weight": 0.45,
-        "value": -0.107,
-        "detail": "5 shared opponent(s), average margin swing -3 pts"
+        "value": 0.02,
+        "detail": "5 shared opponent(s), average margin swing +1 pts"
        },
        {
         "label": "League form",
@@ -3314,8 +3171,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -1,
-        "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 5W-0D-0L (+31 avg over 5)"
+        "value": -0.907,
+        "detail": "Ballincollig 3W-1D-1L (+4 avg over 5), opponent 5W-0D-0L (+32 avg over 5)"
        },
        {
         "label": "Venue",
@@ -3328,10 +3185,10 @@
        {
         "opponent": "Charleville and District RFC 1st XV",
         "ballincolligMargin": -1,
-        "opponentMargin": 49,
-        "diff": -50,
+        "opponentMargin": 30,
+        "diff": -31,
         "ballincolligScore": "19-20",
-        "opponentScore": "57-8"
+        "opponentScore": "45-15"
        },
        {
         "opponent": "Fermoy RFC 1st XV",
@@ -3491,7 +3348,7 @@
      "nextMeeting": null,
      "rating": {
       "band": "green",
-      "score": 0.722,
+      "score": 0.753,
       "confidence": "high",
       "signals": [
        {
@@ -3509,11 +3366,19 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.507,
-        "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 1W-0D-4L (-15 avg over 5)"
+        "value": 0.647,
+        "detail": "Ballincollig 3W-1D-1L (+4 avg over 5), opponent 1W-0D-4L (-15 avg over 5)"
        }
       ],
       "commonOpponents": [
+       {
+        "opponent": "Muskerry RFC 1st XV",
+        "ballincolligMargin": -2,
+        "opponentMargin": -24,
+        "diff": 22,
+        "ballincolligScore": "31-33",
+        "opponentScore": "33-57"
+       },
        {
         "opponent": "Charleville and District RFC 1st XV",
         "ballincolligMargin": -1,
@@ -3529,14 +3394,6 @@
         "diff": 41,
         "ballincolligScore": "31-10",
         "opponentScore": "17-37"
-       },
-       {
-        "opponent": "Muskerry RFC 1st XV",
-        "ballincolligMargin": -2,
-        "opponentMargin": -24,
-        "diff": 22,
-        "ballincolligScore": "31-33",
-        "opponentScore": "33-57"
        },
        {
         "opponent": "Castleisland RFC 1st XV",
@@ -3672,7 +3529,7 @@
      "nextMeeting": null,
      "rating": {
       "band": "green",
-      "score": 0.44,
+      "score": 0.471,
       "confidence": "high",
       "signals": [
        {
@@ -3690,19 +3547,11 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.2,
-        "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 1W-0D-4L (-6 avg over 5)"
+        "value": 0.34,
+        "detail": "Ballincollig 3W-1D-1L (+4 avg over 5), opponent 1W-0D-4L (-6 avg over 5)"
        }
       ],
       "commonOpponents": [
-       {
-        "opponent": "Carrick on Suir RFC 1st XV",
-        "ballincolligMargin": 21,
-        "opponentMargin": -2,
-        "diff": 23,
-        "ballincolligScore": "31-10",
-        "opponentScore": "27-29"
-       },
        {
         "opponent": "Muskerry RFC 1st XV",
         "ballincolligMargin": -2,
@@ -3710,6 +3559,14 @@
         "diff": 6,
         "ballincolligScore": "31-33",
         "opponentScore": "0-8"
+       },
+       {
+        "opponent": "Carrick on Suir RFC 1st XV",
+        "ballincolligMargin": 21,
+        "opponentMargin": -2,
+        "diff": 23,
+        "ballincolligScore": "31-10",
+        "opponentScore": "27-29"
        },
        {
         "opponent": "Castleisland RFC 1st XV",
@@ -3838,7 +3695,7 @@
       "round": null,
       "rating": {
        "band": "yellow",
-       "score": -0.002,
+       "score": 0.026,
        "confidence": "high",
        "signals": [
         {
@@ -3856,8 +3713,8 @@
         {
          "label": "Recent form",
          "weight": 0.2,
-         "value": 0.493,
-         "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 1W-0D-4L (-15 avg over 5)"
+         "value": 0.633,
+         "detail": "Ballincollig 3W-1D-1L (+4 avg over 5), opponent 1W-0D-4L (-15 avg over 5)"
         },
         {
          "label": "Venue",
@@ -3905,7 +3762,7 @@
      },
      "rating": {
       "band": "yellow",
-      "score": -0.002,
+      "score": 0.026,
       "confidence": "high",
       "signals": [
        {
@@ -3923,8 +3780,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.493,
-        "detail": "Ballincollig 2W-1D-2L (+0 avg over 5), opponent 1W-0D-4L (-15 avg over 5)"
+        "value": 0.633,
+        "detail": "Ballincollig 3W-1D-1L (+4 avg over 5), opponent 1W-0D-4L (-15 avg over 5)"
        },
        {
         "label": "Venue",
@@ -4013,26 +3870,26 @@
      "round": "0th Round",
      "rating": {
       "band": "red",
-      "score": -0.798,
+      "score": -0.548,
       "confidence": "high",
       "signals": [
        {
         "label": "Common opponents",
         "weight": 0.45,
-        "value": -1,
-        "detail": "1 shared opponent(s), average margin swing -33 pts"
+        "value": -0.433,
+        "detail": "2 shared opponent(s), average margin swing -13 pts"
        },
        {
         "label": "League form",
         "weight": 0.25,
-        "value": -0.792,
-        "detail": "1.5 vs 4.7 league points per game"
+        "value": -0.812,
+        "detail": "1.5 vs 4.8 league points per game"
        },
        {
         "label": "Recent form",
         "weight": 0.2,
         "value": -1,
-        "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 2W-0D-1L (+23 avg over 3)"
+        "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 3W-0D-1L (+22 avg over 4)"
        },
        {
         "label": "Venue",
@@ -4049,6 +3906,14 @@
         "diff": -33,
         "ballincolligScore": "24-59",
         "opponentScore": "36-38"
+       },
+       {
+        "opponent": "Cobh Pirates RFC 2nd XV",
+        "ballincolligMargin": 28,
+        "opponentMargin": 21,
+        "diff": 7,
+        "ballincolligScore": "28-0",
+        "opponentScore": "31-10"
        }
       ],
       "summary": "A hard one. Expect to be underdogs."
@@ -4067,7 +3932,7 @@
      "round": null,
      "rating": {
       "band": "red",
-      "score": -0.31,
+      "score": -0.312,
       "confidence": "high",
       "signals": [
        {
@@ -4085,8 +3950,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.283,
-        "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 0W-0D-3L (-23 avg over 3)"
+        "value": 0.277,
+        "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 0W-0D-3L (-23 avg over 3)"
        },
        {
         "label": "Venue",
@@ -4121,7 +3986,7 @@
      "round": null,
      "rating": {
       "band": "green",
-      "score": 0.485,
+      "score": 0.484,
       "confidence": "high",
       "signals": [
        {
@@ -4139,8 +4004,8 @@
        {
         "label": "Recent form",
         "weight": 0.133,
-        "value": 0.627,
-        "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 0W-0D-2L (-33 avg over 2)"
+        "value": 0.62,
+        "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 0W-0D-2L (-33 avg over 2)"
        },
        {
         "label": "Venue",
@@ -4175,7 +4040,7 @@
      "round": null,
      "rating": {
       "band": "green",
-      "score": 0.721,
+      "score": 0.72,
       "confidence": "high",
       "signals": [
        {
@@ -4193,8 +4058,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.637,
-        "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 0W-0D-3L (-33 avg over 3)"
+        "value": 0.63,
+        "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 0W-0D-3L (-33 avg over 3)"
        },
        {
         "label": "Venue",
@@ -4229,7 +4094,7 @@
      "round": null,
      "rating": {
       "band": "red",
-      "score": -0.419,
+      "score": -0.421,
       "confidence": "high",
       "signals": [
        {
@@ -4247,8 +4112,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.89,
-        "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 3W-0D-1L (+12 avg over 4)"
+        "value": -0.897,
+        "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 3W-0D-1L (+12 avg over 4)"
        },
        {
         "label": "Venue",
@@ -4399,6 +4264,20 @@
       },
       {
        "pos": 0,
+       "team": "Kanturk RFC 2nd XV",
+       "pld": 4,
+       "w": 4,
+       "d": 0,
+       "l": 0,
+       "bp": null,
+       "pts": 19,
+       "f": 109,
+       "a": 17,
+       "diff": 92,
+       "tries": 16
+      },
+      {
+       "pos": 0,
        "team": "Mallow RFC 2nd XV",
        "pld": 5,
        "w": 3,
@@ -4424,20 +4303,6 @@
        "a": 148,
        "diff": 23,
        "tries": 27
-      },
-      {
-       "pos": 0,
-       "team": "Kanturk RFC 2nd XV",
-       "pld": 3,
-       "w": 3,
-       "d": 0,
-       "l": 0,
-       "bp": null,
-       "pts": 14,
-       "f": 78,
-       "a": 7,
-       "diff": 71,
-       "tries": 11
       },
       {
        "pos": 0,
@@ -4470,16 +4335,16 @@
       {
        "pos": 0,
        "team": "Cobh Pirates RFC 2nd XV",
-       "pld": 2,
+       "pld": 3,
        "w": 0,
        "d": 1,
-       "l": 1,
+       "l": 2,
        "bp": null,
        "pts": 2,
-       "f": 19,
-       "a": 47,
-       "diff": -28,
-       "tries": 3
+       "f": 29,
+       "a": 78,
+       "diff": -49,
+       "tries": 5
       },
       {
        "pos": 0,
@@ -4603,7 +4468,7 @@
       "round": null,
       "rating": {
        "band": "red",
-       "score": -0.31,
+       "score": -0.312,
        "confidence": "high",
        "signals": [
         {
@@ -4621,8 +4486,8 @@
         {
          "label": "Recent form",
          "weight": 0.2,
-         "value": 0.283,
-         "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 0W-0D-3L (-23 avg over 3)"
+         "value": 0.277,
+         "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 0W-0D-3L (-23 avg over 3)"
         },
         {
          "label": "Venue",
@@ -4646,7 +4511,7 @@
      },
      "rating": {
       "band": "red",
-      "score": -0.31,
+      "score": -0.312,
       "confidence": "high",
       "signals": [
        {
@@ -4664,8 +4529,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.283,
-        "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 0W-0D-3L (-23 avg over 3)"
+        "value": 0.277,
+        "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 0W-0D-3L (-23 avg over 3)"
        },
        {
         "label": "Venue",
@@ -4694,28 +4559,42 @@
      "tableRow": {
       "pos": 0,
       "team": "Cobh Pirates RFC 2nd XV",
-      "pld": 2,
+      "pld": 3,
       "w": 0,
       "d": 1,
-      "l": 1,
+      "l": 2,
       "bp": null,
       "pts": 2,
-      "f": 19,
-      "a": 47,
-      "diff": -28,
-      "tries": 3,
+      "f": 29,
+      "a": 78,
+      "diff": -49,
+      "tries": 5,
       "rowIndex": 7
      },
      "form": {
-      "played": 2,
+      "played": 3,
       "w": 0,
       "d": 1,
-      "l": 1,
-      "pf": 19,
-      "pa": 47,
-      "avgMargin": -14.0,
+      "l": 2,
+      "pf": 29,
+      "pa": 78,
+      "avgMargin": -16.3,
       "winRate": 0.0,
       "last5": [
+       {
+        "team": "Cobh Pirates RFC 2nd XV",
+        "opponent": "Kanturk RFC 2nd XV",
+        "oppKey": "kanturk rfc 2nd xv",
+        "pf": 10,
+        "pa": 31,
+        "margin": -21,
+        "outcome": "L",
+        "date": "2026-12-11",
+        "venue": "Kanturk",
+        "comp": "South - Junior 3 League",
+        "compId": "219174",
+        "home": false
+       },
        {
         "team": "Cobh Pirates RFC 2nd XV",
         "opponent": "Muskerry RFC 2nd XV",
@@ -4767,7 +4646,7 @@
      "nextMeeting": null,
      "rating": {
       "band": "red",
-      "score": -0.504,
+      "score": -0.428,
       "confidence": "high",
       "signals": [
        {
@@ -4779,14 +4658,14 @@
        {
         "label": "League form",
         "weight": 0.25,
-        "value": 0.125,
-        "detail": "1.5 vs 1.0 league points per game"
+        "value": 0.208,
+        "detail": "1.5 vs 0.7 league points per game"
        },
        {
         "label": "Recent form",
-        "weight": 0.133,
-        "value": -0.007,
-        "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 0W-1D-1L (-14 avg over 2)"
+        "weight": 0.2,
+        "value": 0.063,
+        "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 0W-1D-2L (-16 avg over 3)"
        }
       ],
       "commonOpponents": [
@@ -4892,7 +4771,7 @@
       "round": null,
       "rating": {
        "band": "green",
-       "score": 0.485,
+       "score": 0.484,
        "confidence": "high",
        "signals": [
         {
@@ -4910,8 +4789,8 @@
         {
          "label": "Recent form",
          "weight": 0.133,
-         "value": 0.627,
-         "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 0W-0D-2L (-33 avg over 2)"
+         "value": 0.62,
+         "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 0W-0D-2L (-33 avg over 2)"
         },
         {
          "label": "Venue",
@@ -4935,7 +4814,7 @@
      },
      "rating": {
       "band": "green",
-      "score": 0.485,
+      "score": 0.484,
       "confidence": "high",
       "signals": [
        {
@@ -4953,8 +4832,8 @@
        {
         "label": "Recent form",
         "weight": 0.133,
-        "value": 0.627,
-        "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 0W-0D-2L (-33 avg over 2)"
+        "value": 0.62,
+        "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 0W-0D-2L (-33 avg over 2)"
        },
        {
         "label": "Venue",
@@ -5063,7 +4942,7 @@
       "round": null,
       "rating": {
        "band": "green",
-       "score": 0.721,
+       "score": 0.72,
        "confidence": "high",
        "signals": [
         {
@@ -5081,8 +4960,8 @@
         {
          "label": "Recent form",
          "weight": 0.2,
-         "value": 0.637,
-         "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 0W-0D-3L (-33 avg over 3)"
+         "value": 0.63,
+         "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 0W-0D-3L (-33 avg over 3)"
         },
         {
          "label": "Venue",
@@ -5106,7 +4985,7 @@
      },
      "rating": {
       "band": "green",
-      "score": 0.721,
+      "score": 0.72,
       "confidence": "high",
       "signals": [
        {
@@ -5124,8 +5003,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.637,
-        "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 0W-0D-3L (-33 avg over 3)"
+        "value": 0.63,
+        "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 0W-0D-3L (-33 avg over 3)"
        },
        {
         "label": "Venue",
@@ -5154,28 +5033,42 @@
      "tableRow": {
       "pos": 0,
       "team": "Kanturk RFC 2nd XV",
-      "pld": 3,
-      "w": 3,
+      "pld": 4,
+      "w": 4,
       "d": 0,
       "l": 0,
       "bp": null,
-      "pts": 14,
-      "f": 78,
-      "a": 7,
-      "diff": 71,
-      "tries": 11,
-      "rowIndex": 4
+      "pts": 19,
+      "f": 109,
+      "a": 17,
+      "diff": 92,
+      "tries": 16,
+      "rowIndex": 2
      },
      "form": {
-      "played": 3,
-      "w": 2,
+      "played": 4,
+      "w": 3,
       "d": 0,
       "l": 1,
-      "pf": 114,
-      "pa": 45,
-      "avgMargin": 23.0,
-      "winRate": 0.667,
+      "pf": 145,
+      "pa": 55,
+      "avgMargin": 22.5,
+      "winRate": 0.75,
       "last5": [
+       {
+        "team": "Kanturk RFC 2nd XV",
+        "opponent": "Cobh Pirates RFC 2nd XV",
+        "oppKey": "cobh pirates rfc 2nd xv",
+        "pf": 31,
+        "pa": 10,
+        "margin": 21,
+        "outcome": "W",
+        "date": "2026-12-11",
+        "venue": "Kanturk",
+        "comp": "South - Junior 3 League",
+        "compId": "219174",
+        "home": false
+       },
        {
         "team": "Kanturk RFC 2nd XV",
         "opponent": "Fermoy RFC 2nd XV",
@@ -5234,26 +5127,26 @@
       "round": "0th Round",
       "rating": {
        "band": "red",
-       "score": -0.798,
+       "score": -0.548,
        "confidence": "high",
        "signals": [
         {
          "label": "Common opponents",
          "weight": 0.45,
-         "value": -1,
-         "detail": "1 shared opponent(s), average margin swing -33 pts"
+         "value": -0.433,
+         "detail": "2 shared opponent(s), average margin swing -13 pts"
         },
         {
          "label": "League form",
          "weight": 0.25,
-         "value": -0.792,
-         "detail": "1.5 vs 4.7 league points per game"
+         "value": -0.812,
+         "detail": "1.5 vs 4.8 league points per game"
         },
         {
          "label": "Recent form",
          "weight": 0.2,
          "value": -1,
-         "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 2W-0D-1L (+23 avg over 3)"
+         "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 3W-0D-1L (+22 avg over 4)"
         },
         {
          "label": "Venue",
@@ -5270,6 +5163,14 @@
          "diff": -33,
          "ballincolligScore": "24-59",
          "opponentScore": "36-38"
+        },
+        {
+         "opponent": "Cobh Pirates RFC 2nd XV",
+         "ballincolligMargin": 28,
+         "opponentMargin": 21,
+         "diff": 7,
+         "ballincolligScore": "28-0",
+         "opponentScore": "31-10"
         }
        ],
        "summary": "A hard one. Expect to be underdogs."
@@ -5277,26 +5178,26 @@
      },
      "rating": {
       "band": "red",
-      "score": -0.798,
+      "score": -0.548,
       "confidence": "high",
       "signals": [
        {
         "label": "Common opponents",
         "weight": 0.45,
-        "value": -1,
-        "detail": "1 shared opponent(s), average margin swing -33 pts"
+        "value": -0.433,
+        "detail": "2 shared opponent(s), average margin swing -13 pts"
        },
        {
         "label": "League form",
         "weight": 0.25,
-        "value": -0.792,
-        "detail": "1.5 vs 4.7 league points per game"
+        "value": -0.812,
+        "detail": "1.5 vs 4.8 league points per game"
        },
        {
         "label": "Recent form",
         "weight": 0.2,
         "value": -1,
-        "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 2W-0D-1L (+23 avg over 3)"
+        "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 3W-0D-1L (+22 avg over 4)"
        },
        {
         "label": "Venue",
@@ -5313,6 +5214,14 @@
         "diff": -33,
         "ballincolligScore": "24-59",
         "opponentScore": "36-38"
+       },
+       {
+        "opponent": "Cobh Pirates RFC 2nd XV",
+        "ballincolligMargin": 28,
+        "opponentMargin": 21,
+        "diff": 7,
+        "ballincolligScore": "28-0",
+        "opponentScore": "31-10"
        }
       ],
       "summary": "A hard one. Expect to be underdogs."
@@ -5335,7 +5244,7 @@
       "a": 81,
       "diff": 50,
       "tries": 21,
-      "rowIndex": 2
+      "rowIndex": 3
      },
      "form": {
       "played": 4,
@@ -5419,7 +5328,7 @@
       "round": null,
       "rating": {
        "band": "red",
-       "score": -0.419,
+       "score": -0.421,
        "confidence": "high",
        "signals": [
         {
@@ -5437,8 +5346,8 @@
         {
          "label": "Recent form",
          "weight": 0.2,
-         "value": -0.89,
-         "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 3W-0D-1L (+12 avg over 4)"
+         "value": -0.897,
+         "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 3W-0D-1L (+12 avg over 4)"
         },
         {
          "label": "Venue",
@@ -5470,7 +5379,7 @@
      },
      "rating": {
       "band": "red",
-      "score": -0.419,
+      "score": -0.421,
       "confidence": "high",
       "signals": [
        {
@@ -5488,8 +5397,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.89,
-        "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 3W-0D-1L (+12 avg over 4)"
+        "value": -0.897,
+        "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 3W-0D-1L (+12 avg over 4)"
        },
        {
         "label": "Venue",
@@ -5536,7 +5445,7 @@
       "a": 148,
       "diff": 23,
       "tries": 27,
-      "rowIndex": 3
+      "rowIndex": 4
      },
      "form": {
       "played": 5,
@@ -5641,7 +5550,7 @@
      "nextMeeting": null,
      "rating": {
       "band": "yellow",
-      "score": 0.098,
+      "score": 0.097,
       "confidence": "high",
       "signals": [
        {
@@ -5659,8 +5568,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.627,
-        "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 2W-1D-2L (+5 avg over 5)"
+        "value": -0.633,
+        "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 2W-1D-2L (+5 avg over 5)"
        }
       ],
       "commonOpponents": [
@@ -5841,7 +5750,7 @@
         "label": "Recent form",
         "weight": 0.2,
         "value": -1,
-        "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 5W-0D-0L (+19 avg over 5)"
+        "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 5W-0D-0L (+19 avg over 5)"
        }
       ],
       "commonOpponents": [
@@ -5881,12 +5790,12 @@
     }
    ],
    "record": {
-    "p": 3,
+    "p": 4,
     "w": 1,
-    "d": 0,
+    "d": 1,
     "l": 2,
-    "pf": 57,
-    "pa": 80
+    "pf": 83,
+    "pa": 106
    },
    "fixtures": [
     {
@@ -5902,7 +5811,7 @@
      "round": null,
      "rating": {
       "band": "red",
-      "score": -0.859,
+      "score": -0.827,
       "confidence": "high",
       "signals": [
        {
@@ -5914,14 +5823,14 @@
        {
         "label": "League form",
         "weight": 0.25,
-        "value": -0.713,
-        "detail": "0.8 vs 3.6 league points per game"
+        "value": -0.6,
+        "detail": "1.2 vs 3.6 league points per game"
        },
        {
         "label": "Recent form",
         "weight": 0.067,
         "value": -1,
-        "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 1W-0D-0L (+84 avg over 1)"
+        "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 1W-0D-0L (+84 avg over 1)"
        },
        {
         "label": "Venue",
@@ -5944,76 +5853,6 @@
      }
     },
     {
-     "date": "2026-12-11",
-     "time": "19:30",
-     "comp": "Womens Division 2B",
-     "compId": "218360",
-     "compUrl": "https://munsterrugby.sportlomo.com/league/218360/",
-     "ourTeam": "Ballincollig RFC 2nd XV",
-     "opponent": "Sundays Well RFC 1st XV",
-     "venue": "Virgin Media Park",
-     "home": false,
-     "round": null,
-     "rating": {
-      "band": "yellow",
-      "score": -0.059,
-      "confidence": "high",
-      "signals": [
-       {
-        "label": "Common opponents",
-        "weight": 0.45,
-        "value": 0.078,
-        "detail": "3 shared opponent(s), average margin swing +2 pts"
-       },
-       {
-        "label": "League form",
-        "weight": 0.25,
-        "value": -0.062,
-        "detail": "0.8 vs 1.0 league points per game"
-       },
-       {
-        "label": "Recent form",
-        "weight": 0.2,
-        "value": -0.14,
-        "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 1W-0D-2L (-10 avg over 3)"
-       },
-       {
-        "label": "Venue",
-        "weight": 0.1,
-        "value": -0.5,
-        "detail": "Away at Virgin Media Park"
-       }
-      ],
-      "commonOpponents": [
-       {
-        "opponent": "Roaring Water Bay 1st XV",
-        "ballincolligMargin": -10,
-        "opponentMargin": -2,
-        "diff": -8,
-        "ballincolligScore": "7-17",
-        "opponentScore": "17-19"
-       },
-       {
-        "opponent": "Dungarvan RFC 1st XV",
-        "ballincolligMargin": -14,
-        "opponentMargin": 7,
-        "diff": -21,
-        "ballincolligScore": "21-35",
-        "opponentScore": "22-15"
-       },
-       {
-        "opponent": "Waterpark RFC 1st XV",
-        "ballincolligMargin": 1,
-        "opponentMargin": -35,
-        "diff": 36,
-        "ballincolligScore": "29-28",
-        "opponentScore": "0-35"
-       }
-      ],
-      "summary": "Line ball. Could go either way."
-     }
-    },
-    {
      "date": "2027-01-10",
      "time": "13:00",
      "comp": "Womens Division 2B",
@@ -6026,26 +5865,26 @@
      "round": null,
      "rating": {
       "band": "red",
-      "score": -0.654,
+      "score": -0.717,
       "confidence": "high",
       "signals": [
        {
         "label": "Common opponents",
         "weight": 0.45,
-        "value": -0.767,
-        "detail": "1 shared opponent(s), average margin swing -23 pts"
+        "value": -0.967,
+        "detail": "2 shared opponent(s), average margin swing -29 pts"
        },
        {
         "label": "League form",
         "weight": 0.25,
-        "value": -0.812,
-        "detail": "0.8 vs 4.0 league points per game"
+        "value": -0.7,
+        "detail": "1.2 vs 4.0 league points per game"
        },
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.28,
-        "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 1W-0D-4L (-6 avg over 5)"
+        "value": -0.287,
+        "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 1W-0D-4L (-6 avg over 5)"
        },
        {
         "label": "Venue",
@@ -6055,6 +5894,14 @@
        }
       ],
       "commonOpponents": [
+       {
+        "opponent": "Sundays Well RFC 1st XV",
+        "ballincolligMargin": 0,
+        "opponentMargin": 35,
+        "diff": -35,
+        "ballincolligScore": "26-26",
+        "opponentScore": "35-0"
+       },
        {
         "opponent": "Dungarvan RFC 1st XV",
         "ballincolligMargin": -14,
@@ -6080,7 +5927,7 @@
      "round": null,
      "rating": {
       "band": "red",
-      "score": -0.859,
+      "score": -0.827,
       "confidence": "high",
       "signals": [
        {
@@ -6092,14 +5939,14 @@
        {
         "label": "League form",
         "weight": 0.25,
-        "value": -0.713,
-        "detail": "0.8 vs 3.6 league points per game"
+        "value": -0.6,
+        "detail": "1.2 vs 3.6 league points per game"
        },
        {
         "label": "Recent form",
         "weight": 0.067,
         "value": -1,
-        "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 1W-0D-0L (+84 avg over 1)"
+        "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 1W-0D-0L (+84 avg over 1)"
        },
        {
         "label": "Venue",
@@ -6134,26 +5981,26 @@
      "round": null,
      "rating": {
       "band": "yellow",
-      "score": -0.158,
+      "score": -0.079,
       "confidence": "high",
       "signals": [
        {
         "label": "Common opponents",
         "weight": 0.45,
-        "value": -0.117,
-        "detail": "2 shared opponent(s), average margin swing -4 pts"
+        "value": 0.0,
+        "detail": "3 shared opponent(s), average margin swing +0 pts"
        },
        {
         "label": "League form",
         "weight": 0.25,
-        "value": -0.213,
-        "detail": "0.8 vs 1.6 league points per game"
+        "value": -0.1,
+        "detail": "1.2 vs 1.6 league points per game"
        },
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.513,
-        "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 2W-0D-2L (+1 avg over 4)"
+        "value": -0.52,
+        "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 2W-0D-2L (+1 avg over 4)"
        },
        {
         "label": "Venue",
@@ -6163,6 +6010,14 @@
        }
       ],
       "commonOpponents": [
+       {
+        "opponent": "Sundays Well RFC 1st XV",
+        "ballincolligMargin": 0,
+        "opponentMargin": -7,
+        "diff": 7,
+        "ballincolligScore": "26-26",
+        "opponentScore": "15-22"
+       },
        {
         "opponent": "Roaring Water Bay 1st XV",
         "ballincolligMargin": -10,
@@ -6195,27 +6050,27 @@
      "home": false,
      "round": null,
      "rating": {
-      "band": "red",
-      "score": -0.211,
+      "band": "yellow",
+      "score": -0.147,
       "confidence": "high",
       "signals": [
        {
         "label": "Common opponents",
         "weight": 0.45,
-        "value": -0.233,
-        "detail": "1 shared opponent(s), average margin swing -7 pts"
+        "value": -0.15,
+        "detail": "2 shared opponent(s), average margin swing -4 pts"
        },
        {
         "label": "League form",
         "weight": 0.25,
-        "value": -0.375,
-        "detail": "0.8 vs 2.2 league points per game"
+        "value": -0.263,
+        "detail": "1.2 vs 2.2 league points per game"
        },
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.187,
-        "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 2W-0D-2L (-20 avg over 4)"
+        "value": 0.18,
+        "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 2W-0D-2L (-20 avg over 4)"
        },
        {
         "label": "Venue",
@@ -6226,6 +6081,14 @@
       ],
       "commonOpponents": [
        {
+        "opponent": "Sundays Well RFC 1st XV",
+        "ballincolligMargin": 0,
+        "opponentMargin": 2,
+        "diff": -2,
+        "ballincolligScore": "26-26",
+        "opponentScore": "19-17"
+       },
+       {
         "opponent": "Dungarvan RFC 1st XV",
         "ballincolligMargin": -14,
         "opponentMargin": -7,
@@ -6234,7 +6097,7 @@
         "opponentScore": "5-12"
        }
       ],
-      "summary": "A hard one. Expect to be underdogs."
+      "summary": "Line ball. Could go either way."
      }
     },
     {
@@ -6250,7 +6113,7 @@
      "round": null,
      "rating": {
       "band": "yellow",
-      "score": 0.041,
+      "score": 0.027,
       "confidence": "high",
       "signals": [
        {
@@ -6262,14 +6125,14 @@
        {
         "label": "League form",
         "weight": 0.25,
-        "value": -0.062,
-        "detail": "0.8 vs 1.0 league points per game"
+        "value": -0.05,
+        "detail": "1.2 vs 1.4 league points per game"
        },
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.14,
-        "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 1W-0D-2L (-10 avg over 3)"
+        "value": -0.23,
+        "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 1W-1D-2L (-8 avg over 4)"
        },
        {
         "label": "Venue",
@@ -6309,6 +6172,22 @@
     }
    ],
    "results": [
+    {
+     "date": "2026-12-11",
+     "comp": "Womens Division 2B",
+     "compId": "218360",
+     "compUrl": "https://munsterrugby.sportlomo.com/league/218360/",
+     "ourTeam": "Ballincollig RFC 2nd XV",
+     "opponent": "Sundays Well RFC 1st XV",
+     "pf": 26,
+     "pa": 26,
+     "triesFor": 4,
+     "triesAgainst": 4,
+     "venue": "Virgin Media Park",
+     "home": false,
+     "round": "0th Round",
+     "outcome": "D"
+    },
     {
      "date": "2026-12-06",
      "comp": "Womens Division 2B",
@@ -6443,30 +6322,30 @@
       {
        "pos": 0,
        "team": "Sundays Well RFC 1st XV",
-       "pld": 4,
+       "pld": 5,
        "w": 1,
-       "d": 0,
+       "d": 1,
        "l": 3,
-       "bp": 2,
-       "pts": 4,
-       "f": 39,
-       "a": 69,
+       "bp": 3,
+       "pts": 7,
+       "f": 65,
+       "a": 95,
        "diff": -30,
-       "tries": 7
+       "tries": 11
       },
       {
        "pos": 0,
        "team": "Ballincollig RFC 2nd XV",
-       "pld": 4,
+       "pld": 5,
        "w": 1,
-       "d": 0,
+       "d": 1,
        "l": 3,
-       "bp": 1,
-       "pts": 3,
-       "f": 57,
-       "a": 80,
+       "bp": 2,
+       "pts": 6,
+       "f": 83,
+       "a": 106,
        "diff": -23,
-       "tries": 9
+       "tries": 13
       }
      ],
      "ourTeams": [
@@ -6593,26 +6472,26 @@
       "round": null,
       "rating": {
        "band": "yellow",
-       "score": -0.158,
+       "score": -0.079,
        "confidence": "high",
        "signals": [
         {
          "label": "Common opponents",
          "weight": 0.45,
-         "value": -0.117,
-         "detail": "2 shared opponent(s), average margin swing -4 pts"
+         "value": 0.0,
+         "detail": "3 shared opponent(s), average margin swing +0 pts"
         },
         {
          "label": "League form",
          "weight": 0.25,
-         "value": -0.213,
-         "detail": "0.8 vs 1.6 league points per game"
+         "value": -0.1,
+         "detail": "1.2 vs 1.6 league points per game"
         },
         {
          "label": "Recent form",
          "weight": 0.2,
-         "value": -0.513,
-         "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 2W-0D-2L (+1 avg over 4)"
+         "value": -0.52,
+         "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 2W-0D-2L (+1 avg over 4)"
         },
         {
          "label": "Venue",
@@ -6622,6 +6501,14 @@
         }
        ],
        "commonOpponents": [
+        {
+         "opponent": "Sundays Well RFC 1st XV",
+         "ballincolligMargin": 0,
+         "opponentMargin": -7,
+         "diff": 7,
+         "ballincolligScore": "26-26",
+         "opponentScore": "15-22"
+        },
         {
          "opponent": "Roaring Water Bay 1st XV",
          "ballincolligMargin": -10,
@@ -6644,26 +6531,26 @@
      },
      "rating": {
       "band": "yellow",
-      "score": -0.158,
+      "score": -0.079,
       "confidence": "high",
       "signals": [
        {
         "label": "Common opponents",
         "weight": 0.45,
-        "value": -0.117,
-        "detail": "2 shared opponent(s), average margin swing -4 pts"
+        "value": 0.0,
+        "detail": "3 shared opponent(s), average margin swing +0 pts"
        },
        {
         "label": "League form",
         "weight": 0.25,
-        "value": -0.213,
-        "detail": "0.8 vs 1.6 league points per game"
+        "value": -0.1,
+        "detail": "1.2 vs 1.6 league points per game"
        },
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.513,
-        "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 2W-0D-2L (+1 avg over 4)"
+        "value": -0.52,
+        "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 2W-0D-2L (+1 avg over 4)"
        },
        {
         "label": "Venue",
@@ -6673,6 +6560,14 @@
        }
       ],
       "commonOpponents": [
+       {
+        "opponent": "Sundays Well RFC 1st XV",
+        "ballincolligMargin": 0,
+        "opponentMargin": -7,
+        "diff": 7,
+        "ballincolligScore": "26-26",
+        "opponentScore": "15-22"
+       },
        {
         "opponent": "Roaring Water Bay 1st XV",
         "ballincolligMargin": -10,
@@ -6810,27 +6705,27 @@
       "home": false,
       "round": null,
       "rating": {
-       "band": "red",
-       "score": -0.211,
+       "band": "yellow",
+       "score": -0.147,
        "confidence": "high",
        "signals": [
         {
          "label": "Common opponents",
          "weight": 0.45,
-         "value": -0.233,
-         "detail": "1 shared opponent(s), average margin swing -7 pts"
+         "value": -0.15,
+         "detail": "2 shared opponent(s), average margin swing -4 pts"
         },
         {
          "label": "League form",
          "weight": 0.25,
-         "value": -0.375,
-         "detail": "0.8 vs 2.2 league points per game"
+         "value": -0.263,
+         "detail": "1.2 vs 2.2 league points per game"
         },
         {
          "label": "Recent form",
          "weight": 0.2,
-         "value": 0.187,
-         "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 2W-0D-2L (-20 avg over 4)"
+         "value": 0.18,
+         "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 2W-0D-2L (-20 avg over 4)"
         },
         {
          "label": "Venue",
@@ -6841,6 +6736,14 @@
        ],
        "commonOpponents": [
         {
+         "opponent": "Sundays Well RFC 1st XV",
+         "ballincolligMargin": 0,
+         "opponentMargin": 2,
+         "diff": -2,
+         "ballincolligScore": "26-26",
+         "opponentScore": "19-17"
+        },
+        {
          "opponent": "Dungarvan RFC 1st XV",
          "ballincolligMargin": -14,
          "opponentMargin": -7,
@@ -6849,31 +6752,31 @@
          "opponentScore": "5-12"
         }
        ],
-       "summary": "A hard one. Expect to be underdogs."
+       "summary": "Line ball. Could go either way."
       }
      },
      "rating": {
-      "band": "red",
-      "score": -0.211,
+      "band": "yellow",
+      "score": -0.147,
       "confidence": "high",
       "signals": [
        {
         "label": "Common opponents",
         "weight": 0.45,
-        "value": -0.233,
-        "detail": "1 shared opponent(s), average margin swing -7 pts"
+        "value": -0.15,
+        "detail": "2 shared opponent(s), average margin swing -4 pts"
        },
        {
         "label": "League form",
         "weight": 0.25,
-        "value": -0.375,
-        "detail": "0.8 vs 2.2 league points per game"
+        "value": -0.263,
+        "detail": "1.2 vs 2.2 league points per game"
        },
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.187,
-        "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 2W-0D-2L (-20 avg over 4)"
+        "value": 0.18,
+        "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 2W-0D-2L (-20 avg over 4)"
        },
        {
         "label": "Venue",
@@ -6884,6 +6787,14 @@
       ],
       "commonOpponents": [
        {
+        "opponent": "Sundays Well RFC 1st XV",
+        "ballincolligMargin": 0,
+        "opponentMargin": 2,
+        "diff": -2,
+        "ballincolligScore": "26-26",
+        "opponentScore": "19-17"
+       },
+       {
         "opponent": "Dungarvan RFC 1st XV",
         "ballincolligMargin": -14,
         "opponentMargin": -7,
@@ -6892,7 +6803,7 @@
         "opponentScore": "5-12"
        }
       ],
-      "summary": "A hard one. Expect to be underdogs."
+      "summary": "Line ball. Could go either way."
      }
     },
     {
@@ -6902,28 +6813,42 @@
      "tableRow": {
       "pos": 0,
       "team": "Sundays Well RFC 1st XV",
-      "pld": 4,
+      "pld": 5,
       "w": 1,
-      "d": 0,
+      "d": 1,
       "l": 3,
-      "bp": 2,
-      "pts": 4,
-      "f": 39,
-      "a": 69,
+      "bp": 3,
+      "pts": 7,
+      "f": 65,
+      "a": 95,
       "diff": -30,
-      "tries": 7,
+      "tries": 11,
       "rowIndex": 5
      },
      "form": {
-      "played": 3,
+      "played": 4,
       "w": 1,
-      "d": 0,
+      "d": 1,
       "l": 2,
-      "pf": 39,
-      "pa": 69,
-      "avgMargin": -10.0,
-      "winRate": 0.333,
+      "pf": 65,
+      "pa": 95,
+      "avgMargin": -7.5,
+      "winRate": 0.25,
       "last5": [
+       {
+        "team": "Sundays Well RFC 1st XV",
+        "opponent": "Ballincollig RFC 2nd XV",
+        "oppKey": "ballincollig rfc 2nd xv",
+        "pf": 26,
+        "pa": 26,
+        "margin": 0,
+        "outcome": "D",
+        "date": "2026-12-11",
+        "venue": "Virgin Media Park",
+        "comp": "Womens Division 2B",
+        "compId": "218360",
+        "home": false
+       },
        {
         "team": "Sundays Well RFC 1st XV",
         "opponent": "Roaring Water Bay 1st XV",
@@ -6968,21 +6893,38 @@
        }
       ]
      },
-     "headToHead": [],
+     "headToHead": [
+      {
+       "date": "2026-12-11",
+       "comp": "Womens Division 2B",
+       "compId": "218360",
+       "compUrl": "https://munsterrugby.sportlomo.com/league/218360/",
+       "ourTeam": "Ballincollig RFC 2nd XV",
+       "opponent": "Sundays Well RFC 1st XV",
+       "pf": 26,
+       "pa": 26,
+       "triesFor": 4,
+       "triesAgainst": 4,
+       "venue": "Virgin Media Park",
+       "home": false,
+       "round": "0th Round",
+       "outcome": "D"
+      }
+     ],
      "nextMeeting": {
-      "date": "2026-12-11",
-      "time": "19:30",
+      "date": "2027-03-07",
+      "time": "13:00",
       "comp": "Womens Division 2B",
       "compId": "218360",
       "compUrl": "https://munsterrugby.sportlomo.com/league/218360/",
       "ourTeam": "Ballincollig RFC 2nd XV",
       "opponent": "Sundays Well RFC 1st XV",
-      "venue": "Virgin Media Park",
-      "home": false,
+      "venue": "Tanner Park",
+      "home": true,
       "round": null,
       "rating": {
        "band": "yellow",
-       "score": -0.059,
+       "score": 0.027,
        "confidence": "high",
        "signals": [
         {
@@ -6994,20 +6936,20 @@
         {
          "label": "League form",
          "weight": 0.25,
-         "value": -0.062,
-         "detail": "0.8 vs 1.0 league points per game"
+         "value": -0.05,
+         "detail": "1.2 vs 1.4 league points per game"
         },
         {
          "label": "Recent form",
          "weight": 0.2,
-         "value": -0.14,
-         "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 1W-0D-2L (-10 avg over 3)"
+         "value": -0.23,
+         "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 1W-1D-2L (-8 avg over 4)"
         },
         {
          "label": "Venue",
          "weight": 0.1,
-         "value": -0.5,
-         "detail": "Away at Virgin Media Park"
+         "value": 0.5,
+         "detail": "At Tanner Park"
         }
        ],
        "commonOpponents": [
@@ -7041,7 +6983,7 @@
      },
      "rating": {
       "band": "yellow",
-      "score": -0.059,
+      "score": 0.027,
       "confidence": "high",
       "signals": [
        {
@@ -7053,20 +6995,20 @@
        {
         "label": "League form",
         "weight": 0.25,
-        "value": -0.062,
-        "detail": "0.8 vs 1.0 league points per game"
+        "value": -0.05,
+        "detail": "1.2 vs 1.4 league points per game"
        },
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.14,
-        "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 1W-0D-2L (-10 avg over 3)"
+        "value": -0.23,
+        "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 1W-1D-2L (-8 avg over 4)"
        },
        {
         "label": "Venue",
         "weight": 0.1,
-        "value": -0.5,
-        "detail": "Away at Virgin Media Park"
+        "value": 0.5,
+        "detail": "At Tanner Park"
        }
       ],
       "commonOpponents": [
@@ -7157,7 +7099,7 @@
       "round": null,
       "rating": {
        "band": "red",
-       "score": -0.859,
+       "score": -0.827,
        "confidence": "high",
        "signals": [
         {
@@ -7169,14 +7111,14 @@
         {
          "label": "League form",
          "weight": 0.25,
-         "value": -0.713,
-         "detail": "0.8 vs 3.6 league points per game"
+         "value": -0.6,
+         "detail": "1.2 vs 3.6 league points per game"
         },
         {
          "label": "Recent form",
          "weight": 0.067,
          "value": -1,
-         "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 1W-0D-0L (+84 avg over 1)"
+         "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 1W-0D-0L (+84 avg over 1)"
         },
         {
          "label": "Venue",
@@ -7200,7 +7142,7 @@
      },
      "rating": {
       "band": "red",
-      "score": -0.859,
+      "score": -0.827,
       "confidence": "high",
       "signals": [
        {
@@ -7212,14 +7154,14 @@
        {
         "label": "League form",
         "weight": 0.25,
-        "value": -0.713,
-        "detail": "0.8 vs 3.6 league points per game"
+        "value": -0.6,
+        "detail": "1.2 vs 3.6 league points per game"
        },
        {
         "label": "Recent form",
         "weight": 0.067,
         "value": -1,
-        "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 1W-0D-0L (+84 avg over 1)"
+        "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 1W-0D-0L (+84 avg over 1)"
        },
        {
         "label": "Venue",
@@ -7373,26 +7315,26 @@
       "round": null,
       "rating": {
        "band": "red",
-       "score": -0.654,
+       "score": -0.717,
        "confidence": "high",
        "signals": [
         {
          "label": "Common opponents",
          "weight": 0.45,
-         "value": -0.767,
-         "detail": "1 shared opponent(s), average margin swing -23 pts"
+         "value": -0.967,
+         "detail": "2 shared opponent(s), average margin swing -29 pts"
         },
         {
          "label": "League form",
          "weight": 0.25,
-         "value": -0.812,
-         "detail": "0.8 vs 4.0 league points per game"
+         "value": -0.7,
+         "detail": "1.2 vs 4.0 league points per game"
         },
         {
          "label": "Recent form",
          "weight": 0.2,
-         "value": -0.28,
-         "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 1W-0D-4L (-6 avg over 5)"
+         "value": -0.287,
+         "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 1W-0D-4L (-6 avg over 5)"
         },
         {
          "label": "Venue",
@@ -7402,6 +7344,14 @@
         }
        ],
        "commonOpponents": [
+        {
+         "opponent": "Sundays Well RFC 1st XV",
+         "ballincolligMargin": 0,
+         "opponentMargin": 35,
+         "diff": -35,
+         "ballincolligScore": "26-26",
+         "opponentScore": "35-0"
+        },
         {
          "opponent": "Dungarvan RFC 1st XV",
          "ballincolligMargin": -14,
@@ -7416,26 +7366,26 @@
      },
      "rating": {
       "band": "red",
-      "score": -0.654,
+      "score": -0.717,
       "confidence": "high",
       "signals": [
        {
         "label": "Common opponents",
         "weight": 0.45,
-        "value": -0.767,
-        "detail": "1 shared opponent(s), average margin swing -23 pts"
+        "value": -0.967,
+        "detail": "2 shared opponent(s), average margin swing -29 pts"
        },
        {
         "label": "League form",
         "weight": 0.25,
-        "value": -0.812,
-        "detail": "0.8 vs 4.0 league points per game"
+        "value": -0.7,
+        "detail": "1.2 vs 4.0 league points per game"
        },
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.28,
-        "detail": "Ballincollig 1W-0D-4L (-14 avg over 5), opponent 1W-0D-4L (-6 avg over 5)"
+        "value": -0.287,
+        "detail": "Ballincollig 0W-1D-4L (-14 avg over 5), opponent 1W-0D-4L (-6 avg over 5)"
        },
        {
         "label": "Venue",
@@ -7445,6 +7395,14 @@
        }
       ],
       "commonOpponents": [
+       {
+        "opponent": "Sundays Well RFC 1st XV",
+        "ballincolligMargin": 0,
+        "opponentMargin": 35,
+        "diff": -35,
+        "ballincolligScore": "26-26",
+        "opponentScore": "35-0"
+       },
        {
         "opponent": "Dungarvan RFC 1st XV",
         "ballincolligMargin": -14,
@@ -7494,7 +7452,7 @@
    },
    "fixtures": [
     {
-     "date": "2026-12-19",
+     "date": "2026-12-30",
      "time": "12:00",
      "comp": "Boys Clubs U18.5 South Munster League Group 3",
      "compId": "219620",
@@ -7506,7 +7464,7 @@
      "round": null,
      "rating": {
       "band": "yellow",
-      "score": 0.082,
+      "score": 0.038,
       "confidence": "high",
       "signals": [
        {
@@ -7524,8 +7482,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.14,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 3W-0D-2L (+1 avg over 5)"
+        "value": -0.36,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 3W-0D-2L (+1 avg over 5)"
        },
        {
         "label": "Venue",
@@ -7833,12 +7791,12 @@
       {
        "pos": 0,
        "team": "Kanturk RFC",
-       "pld": 2,
-       "w": 2,
+       "pld": 3,
+       "w": 3,
        "d": 0,
        "l": 0,
        "bp": null,
-       "pts": 8,
+       "pts": 12,
        "f": null,
        "a": null,
        "diff": null,
@@ -7861,10 +7819,10 @@
       {
        "pos": 0,
        "team": "Crosshaven/Cork Con",
-       "pld": 1,
+       "pld": 2,
        "w": 0,
        "d": 0,
-       "l": 1,
+       "l": 2,
        "bp": null,
        "pts": 0,
        "f": null,
@@ -8015,7 +7973,7 @@
      "nextMeeting": null,
      "rating": {
       "band": "yellow",
-      "score": 0.011,
+      "score": -0.038,
       "confidence": "high",
       "signals": [
        {
@@ -8033,11 +7991,19 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.373,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 1W-1D-3L (-14 avg over 5)"
+        "value": 0.153,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 1W-1D-3L (-14 avg over 5)"
        }
       ],
       "commonOpponents": [
+       {
+        "opponent": "Bantry Bay-Skibbereen",
+        "ballincolligMargin": -25,
+        "opponentMargin": 30,
+        "diff": -55,
+        "ballincolligScore": "14-39",
+        "opponentScore": "30-0"
+       },
        {
         "opponent": "Dolphin-Sundays Well",
         "ballincolligMargin": -2,
@@ -8053,14 +8019,6 @@
         "diff": 23,
         "ballincolligScore": "39-36",
         "opponentScore": "14-34"
-       },
-       {
-        "opponent": "Bantry Bay-Skibbereen",
-        "ballincolligMargin": -25,
-        "opponentMargin": 30,
-        "diff": -55,
-        "ballincolligScore": "14-39",
-        "opponentScore": "30-0"
        },
        {
         "opponent": "Cork Constitution FC White",
@@ -8111,14 +8069,28 @@
      },
      "form": {
       "played": 5,
-      "w": 2,
-      "d": 0,
+      "w": 1,
+      "d": 1,
       "l": 3,
-      "pf": 69,
-      "pa": 118,
-      "avgMargin": -9.8,
-      "winRate": 0.4,
+      "pf": 48,
+      "pa": 122,
+      "avgMargin": -14.8,
+      "winRate": 0.2,
       "last5": [
+       {
+        "team": "Bantry Bay-Skibbereen",
+        "opponent": "Ballincollig RFC",
+        "oppKey": "ballincollig rfc",
+        "pf": 31,
+        "pa": 31,
+        "margin": 0,
+        "outcome": "D",
+        "date": "2026-12-13",
+        "venue": "Tanner Park",
+        "comp": "Girls Clubs U16 Friendly",
+        "compId": "216132",
+        "home": true
+       },
        {
         "team": "Bantry Bay-Skibbereen",
         "opponent": "Ballincollig RFC",
@@ -8174,20 +8146,6 @@
         "comp": "Boys Clubs U18.5 Munster Conference 5",
         "compId": "219967",
         "home": false
-       },
-       {
-        "team": "Bantry Bay-Skibbereen",
-        "opponent": "Ballincollig RFC",
-        "oppKey": "ballincollig rfc",
-        "pf": 52,
-        "pa": 27,
-        "margin": 25,
-        "outcome": "W",
-        "date": "2026-10-03",
-        "venue": "Tanner Park",
-        "comp": "Girls Clubs U18.5 Friendly",
-        "compId": "216134",
-        "home": true
        }
       ]
      },
@@ -8212,7 +8170,7 @@
      "nextMeeting": null,
      "rating": {
       "band": "green",
-      "score": 0.441,
+      "score": 0.429,
       "confidence": "high",
       "signals": [
        {
@@ -8230,8 +8188,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.233,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 2W-0D-3L (-10 avg over 5)"
+        "value": 0.18,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 1W-1D-3L (-15 avg over 5)"
        }
       ],
       "commonOpponents": [
@@ -8385,7 +8343,7 @@
      "nextMeeting": null,
      "rating": {
       "band": "yellow",
-      "score": -0.024,
+      "score": -0.073,
       "confidence": "high",
       "signals": [
        {
@@ -8403,8 +8361,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.087,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 2W-1D-2L (-0 avg over 5)"
+        "value": -0.307,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 2W-1D-2L (-0 avg over 5)"
        }
       ],
       "commonOpponents": [
@@ -8459,10 +8417,10 @@
      "tableRow": {
       "pos": 0,
       "team": "Crosshaven/Cork Con",
-      "pld": 1,
+      "pld": 2,
       "w": 0,
       "d": 0,
-      "l": 1,
+      "l": 2,
       "bp": null,
       "pts": 0,
       "f": null,
@@ -8574,7 +8532,7 @@
      "nextMeeting": null,
      "rating": {
       "band": "yellow",
-      "score": -0.094,
+      "score": -0.143,
       "confidence": "high",
       "signals": [
        {
@@ -8592,8 +8550,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.5,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 4W-0D-1L (+12 avg over 5)"
+        "value": -0.72,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 4W-0D-1L (+12 avg over 5)"
        }
       ],
       "commonOpponents": [
@@ -8632,12 +8590,12 @@
      "tableRow": {
       "pos": 0,
       "team": "Kanturk RFC",
-      "pld": 2,
-      "w": 2,
+      "pld": 3,
+      "w": 3,
       "d": 0,
       "l": 0,
       "bp": null,
-      "pts": 8,
+      "pts": 12,
       "f": null,
       "a": null,
       "diff": null,
@@ -8747,7 +8705,7 @@
      "nextMeeting": null,
      "rating": {
       "band": "green",
-      "score": 0.518,
+      "score": 0.469,
       "confidence": "high",
       "signals": [
        {
@@ -8765,8 +8723,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.707,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 0W-0D-5L (-24 avg over 5)"
+        "value": 0.487,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 0W-0D-5L (-24 avg over 5)"
        }
       ],
       "commonOpponents": [
@@ -8912,7 +8870,7 @@
      "nextMeeting": null,
      "rating": {
       "band": "red",
-      "score": -0.502,
+      "score": -0.551,
       "confidence": "high",
       "signals": [
        {
@@ -8930,11 +8888,19 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.047,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 2W-0D-3L (-1 avg over 5)"
+        "value": -0.267,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 2W-0D-3L (-1 avg over 5)"
        }
       ],
       "commonOpponents": [
+       {
+        "opponent": "Bantry Bay-Skibbereen",
+        "ballincolligMargin": -25,
+        "opponentMargin": 30,
+        "diff": -55,
+        "ballincolligScore": "14-39",
+        "opponentScore": "30-0"
+       },
        {
         "opponent": "Bandon RFC",
         "ballincolligMargin": -9,
@@ -8950,14 +8916,6 @@
         "diff": -3,
         "ballincolligScore": "5-36",
         "opponentScore": "0-28"
-       },
-       {
-        "opponent": "Bantry Bay-Skibbereen",
-        "ballincolligMargin": -25,
-        "opponentMargin": 30,
-        "diff": -55,
-        "ballincolligScore": "14-39",
-        "opponentScore": "30-0"
        },
        {
         "opponent": "Cork Constitution FC White",
@@ -9090,7 +9048,7 @@
      },
      "headToHead": [],
      "nextMeeting": {
-      "date": "2026-12-19",
+      "date": "2026-12-30",
       "time": "12:00",
       "comp": "Boys Clubs U18.5 South Munster League Group 3",
       "compId": "219620",
@@ -9102,7 +9060,7 @@
       "round": null,
       "rating": {
        "band": "yellow",
-       "score": 0.082,
+       "score": 0.038,
        "confidence": "high",
        "signals": [
         {
@@ -9120,8 +9078,8 @@
         {
          "label": "Recent form",
          "weight": 0.2,
-         "value": -0.14,
-         "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 3W-0D-2L (+1 avg over 5)"
+         "value": -0.36,
+         "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 3W-0D-2L (+1 avg over 5)"
         },
         {
          "label": "Venue",
@@ -9161,7 +9119,7 @@
      },
      "rating": {
       "band": "yellow",
-      "score": 0.082,
+      "score": 0.038,
       "confidence": "high",
       "signals": [
        {
@@ -9179,8 +9137,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.14,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 3W-0D-2L (+1 avg over 5)"
+        "value": -0.36,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 3W-0D-2L (+1 avg over 5)"
        },
        {
         "label": "Venue",
@@ -9300,14 +9258,14 @@
      "nextMeeting": null,
      "rating": {
       "band": "red",
-      "score": -0.41,
+      "score": -0.63,
       "confidence": "low",
       "signals": [
        {
         "label": "Recent form",
         "weight": 0.133,
-        "value": -0.41,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 1W-0D-1L (+10 avg over 2)"
+        "value": -0.63,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 1W-0D-1L (+10 avg over 2)"
        }
       ],
       "commonOpponents": [],
@@ -9436,7 +9394,7 @@
      "nextMeeting": null,
      "rating": {
       "band": "green",
-      "score": 0.388,
+      "score": 0.339,
       "confidence": "high",
       "signals": [
        {
@@ -9454,11 +9412,19 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.513,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 0W-0D-5L (-18 avg over 5)"
+        "value": 0.293,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 0W-0D-5L (-18 avg over 5)"
        }
       ],
       "commonOpponents": [
+       {
+        "opponent": "Bantry Bay-Skibbereen",
+        "ballincolligMargin": -25,
+        "opponentMargin": -3,
+        "diff": -22,
+        "ballincolligScore": "14-39",
+        "opponentScore": "14-17"
+       },
        {
         "opponent": "Bandon RFC",
         "ballincolligMargin": -9,
@@ -9474,14 +9440,6 @@
         "diff": 34,
         "ballincolligScore": "39-36",
         "opponentScore": "19-50"
-       },
-       {
-        "opponent": "Bantry Bay-Skibbereen",
-        "ballincolligMargin": -25,
-        "opponentMargin": -3,
-        "diff": -22,
-        "ballincolligScore": "14-39",
-        "opponentScore": "14-17"
        },
        {
         "opponent": "Clonakilty RFC",
@@ -9537,8 +9495,8 @@
      "home": true,
      "round": "1st Round",
      "rating": {
-      "band": "red",
-      "score": -0.217,
+      "band": "yellow",
+      "score": -0.196,
       "confidence": "high",
       "signals": [
        {
@@ -9550,8 +9508,8 @@
        {
         "label": "League form",
         "weight": 0.25,
-        "value": 0.167,
-        "detail": "2.0 vs 1.3 league points per game"
+        "value": 0.25,
+        "detail": "2.0 vs 1.0 league points per game"
        },
        {
         "label": "Recent form",
@@ -9576,7 +9534,7 @@
         "opponentScore": "50-10"
        }
       ],
-      "summary": "A hard one. Expect to be underdogs."
+      "summary": "Line ball. Could go either way."
      }
     },
     {
@@ -9864,12 +9822,12 @@
       {
        "pos": 0,
        "team": "Old Christians RFC",
-       "pld": 2,
-       "w": 2,
+       "pld": 3,
+       "w": 3,
        "d": 0,
        "l": 0,
        "bp": null,
-       "pts": 8,
+       "pts": 12,
        "f": null,
        "a": null,
        "diff": null,
@@ -9892,10 +9850,10 @@
       {
        "pos": 0,
        "team": "Kanturk RFC",
-       "pld": 3,
+       "pld": 4,
        "w": 1,
        "d": 0,
-       "l": 2,
+       "l": 3,
        "bp": null,
        "pts": 4,
        "f": null,
@@ -10312,10 +10270,10 @@
      "tableRow": {
       "pos": 0,
       "team": "Kanturk RFC",
-      "pld": 3,
+      "pld": 4,
       "w": 1,
       "d": 0,
-      "l": 2,
+      "l": 3,
       "bp": null,
       "pts": 4,
       "f": null,
@@ -10419,8 +10377,8 @@
       "home": true,
       "round": "1st Round",
       "rating": {
-       "band": "red",
-       "score": -0.217,
+       "band": "yellow",
+       "score": -0.196,
        "confidence": "high",
        "signals": [
         {
@@ -10432,8 +10390,8 @@
         {
          "label": "League form",
          "weight": 0.25,
-         "value": 0.167,
-         "detail": "2.0 vs 1.3 league points per game"
+         "value": 0.25,
+         "detail": "2.0 vs 1.0 league points per game"
         },
         {
          "label": "Recent form",
@@ -10458,12 +10416,12 @@
          "opponentScore": "50-10"
         }
        ],
-       "summary": "A hard one. Expect to be underdogs."
+       "summary": "Line ball. Could go either way."
       }
      },
      "rating": {
-      "band": "red",
-      "score": -0.217,
+      "band": "yellow",
+      "score": -0.196,
       "confidence": "high",
       "signals": [
        {
@@ -10475,8 +10433,8 @@
        {
         "label": "League form",
         "weight": 0.25,
-        "value": 0.167,
-        "detail": "2.0 vs 1.3 league points per game"
+        "value": 0.25,
+        "detail": "2.0 vs 1.0 league points per game"
        },
        {
         "label": "Recent form",
@@ -10501,7 +10459,7 @@
         "opponentScore": "50-10"
        }
       ],
-      "summary": "A hard one. Expect to be underdogs."
+      "summary": "Line ball. Could go either way."
      }
     },
     {
@@ -10680,12 +10638,12 @@
      "tableRow": {
       "pos": 0,
       "team": "Old Christians RFC",
-      "pld": 2,
-      "w": 2,
+      "pld": 3,
+      "w": 3,
       "d": 0,
       "l": 0,
       "bp": null,
-      "pts": 8,
+      "pts": 12,
       "f": null,
       "a": null,
       "diff": null,
@@ -11084,14 +11042,14 @@
    },
    "fixtures": [
     {
-     "date": "2026-12-19",
-     "time": "12:00",
+     "date": "2026-12-20",
+     "time": "11:30",
      "comp": "Boys Clubs U16 South Munster League Group 4",
      "compId": "219627",
      "compUrl": "https://munsterrugby.sportlomo.com/league/219627/",
      "ourTeam": "Ballincollig RFC White",
      "opponent": "Crosshaven/Cork Con",
-     "venue": "TBC",
+     "venue": "Temple Hill",
      "home": false,
      "round": null,
      "rating": {
@@ -11121,7 +11079,7 @@
         "label": "Venue",
         "weight": 0.1,
         "value": -0.5,
-        "detail": "Away at TBC"
+        "detail": "Away at Temple Hill"
        }
       ],
       "commonOpponents": [
@@ -11528,6 +11486,20 @@
       "last5": [
        {
         "team": "Cobh Pirates RFC",
+        "opponent": "Midleton RFC",
+        "oppKey": "midleton rfc",
+        "pf": 0,
+        "pa": 30,
+        "margin": -30,
+        "outcome": "L",
+        "date": "2026-12-12",
+        "venue": "Towns Park",
+        "comp": "Boys Clubs U14 South Munster League Group 1",
+        "compId": "220164",
+        "home": false
+       },
+       {
+        "team": "Cobh Pirates RFC",
         "opponent": "Ballincollig RFC White",
         "oppKey": "ballincollig rfc white",
         "pf": 22,
@@ -11581,20 +11553,6 @@
         "comp": "Boys Clubs U14 South Munster League Group 1",
         "compId": "220164",
         "home": false
-       },
-       {
-        "team": "Cobh Pirates RFC",
-        "opponent": "Old Christians RFC",
-        "oppKey": "old christians rfc",
-        "pf": 0,
-        "pa": 30,
-        "margin": -30,
-        "outcome": "L",
-        "date": "2026-10-17",
-        "venue": "Rathcooney",
-        "comp": "Boys Clubs U14 South Munster League Group 1",
-        "compId": "220164",
-        "home": false
        }
       ]
      },
@@ -11619,14 +11577,14 @@
      "nextMeeting": null,
      "rating": {
       "band": "red",
-      "score": -0.707,
+      "score": -0.29,
       "confidence": "high",
       "signals": [
        {
         "label": "Common opponents",
         "weight": 0.45,
-        "value": -1,
-        "detail": "1 shared opponent(s), average margin swing -33 pts"
+        "value": -0.167,
+        "detail": "2 shared opponent(s), average margin swing -5 pts"
        },
        {
         "label": "League form",
@@ -11649,6 +11607,14 @@
         "diff": -33,
         "ballincolligScore": "26-57",
         "opponentScore": "14-12"
+       },
+       {
+        "opponent": "Midleton RFC",
+        "ballincolligMargin": -7,
+        "opponentMargin": -30,
+        "diff": 23,
+        "ballincolligScore": "0-7",
+        "opponentScore": "0-30"
        }
       ],
       "summary": "A hard one. Expect to be underdogs."
@@ -11774,14 +11740,14 @@
       }
      ],
      "nextMeeting": {
-      "date": "2026-12-19",
-      "time": "12:00",
+      "date": "2026-12-20",
+      "time": "11:30",
       "comp": "Boys Clubs U16 South Munster League Group 4",
       "compId": "219627",
       "compUrl": "https://munsterrugby.sportlomo.com/league/219627/",
       "ourTeam": "Ballincollig RFC White",
       "opponent": "Crosshaven/Cork Con",
-      "venue": "TBC",
+      "venue": "Temple Hill",
       "home": false,
       "round": null,
       "rating": {
@@ -11811,7 +11777,7 @@
          "label": "Venue",
          "weight": 0.1,
          "value": -0.5,
-         "detail": "Away at TBC"
+         "detail": "Away at Temple Hill"
         }
        ],
        "commonOpponents": [
@@ -11886,7 +11852,7 @@
         "label": "Venue",
         "weight": 0.1,
         "value": -0.5,
-        "detail": "Away at TBC"
+        "detail": "Away at Temple Hill"
        }
       ],
       "commonOpponents": [
@@ -12525,11 +12491,25 @@
       "w": 4,
       "d": 0,
       "l": 1,
-      "pf": 124,
+      "pf": 147,
       "pa": 59,
-      "avgMargin": 13.0,
+      "avgMargin": 17.6,
       "winRate": 0.8,
       "last5": [
+       {
+        "team": "Midleton RFC",
+        "opponent": "Cobh Pirates RFC",
+        "oppKey": "cobh pirates rfc",
+        "pf": 30,
+        "pa": 0,
+        "margin": 30,
+        "outcome": "W",
+        "date": "2026-12-12",
+        "venue": "Towns Park",
+        "comp": "Boys Clubs U14 South Munster League Group 1",
+        "compId": "220164",
+        "home": false
+       },
        {
         "team": "Midleton RFC",
         "opponent": "Highfield RFC",
@@ -12585,20 +12565,6 @@
         "comp": "Boys Clubs U14 South Munster League Group 1",
         "compId": "220164",
         "home": false
-       },
-       {
-        "team": "Midleton RFC",
-        "opponent": "Ballincollig RFC White",
-        "oppKey": "ballincollig rfc white",
-        "pf": 7,
-        "pa": 0,
-        "margin": 7,
-        "outcome": "W",
-        "date": "2026-09-19",
-        "venue": "Towns Park",
-        "comp": "Boys Clubs U16 South Munster League Group 4",
-        "compId": "219627",
-        "home": false
        }
       ]
      },
@@ -12623,14 +12589,14 @@
      "nextMeeting": null,
      "rating": {
       "band": "red",
-      "score": -0.775,
+      "score": -0.851,
       "confidence": "high",
       "signals": [
        {
         "label": "Common opponents",
         "weight": 0.45,
-        "value": -0.9,
-        "detail": "1 shared opponent(s), average margin swing -27 pts"
+        "value": -0.983,
+        "detail": "2 shared opponent(s), average margin swing -30 pts"
        },
        {
         "label": "League form",
@@ -12641,11 +12607,19 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.213,
-        "detail": "Ballincollig 3W-0D-2L (+7 avg over 5), opponent 4W-0D-1L (+13 avg over 5)"
+        "value": -0.367,
+        "detail": "Ballincollig 3W-0D-2L (+7 avg over 5), opponent 4W-0D-1L (+18 avg over 5)"
        }
       ],
       "commonOpponents": [
+       {
+        "opponent": "Cobh Pirates RFC",
+        "ballincolligMargin": -2,
+        "opponentMargin": 30,
+        "diff": -32,
+        "ballincolligScore": "20-22",
+        "opponentScore": "30-0"
+       },
        {
         "opponent": "Highfield RFC",
         "ballincolligMargin": -3,
@@ -12867,92 +12841,14 @@
     }
    ],
    "record": {
-    "p": 11,
+    "p": 12,
     "w": 3,
     "d": 0,
-    "l": 8,
-    "pf": 150,
-    "pa": 224
+    "l": 9,
+    "pf": 172,
+    "pa": 261
    },
    "fixtures": [
-    {
-     "date": "2026-12-13",
-     "time": "12:30",
-     "comp": "Boys Clubs U14 South Munster League Group 1",
-     "compId": "220164",
-     "compUrl": "https://munsterrugby.sportlomo.com/league/220164/",
-     "ourTeam": "Ballincollig RFC",
-     "opponent": "Youghal RFC",
-     "venue": "Youghal",
-     "home": false,
-     "round": null,
-     "rating": {
-      "band": "yellow",
-      "score": 0.037,
-      "confidence": "high",
-      "signals": [
-       {
-        "label": "Common opponents",
-        "weight": 0.45,
-        "value": 0.158,
-        "detail": "4 shared opponent(s), average margin swing +5 pts"
-       },
-       {
-        "label": "League form",
-        "weight": 0.25,
-        "value": -0.175,
-        "detail": "0.8 vs 1.5 league points per game"
-       },
-       {
-        "label": "Recent form",
-        "weight": 0.2,
-        "value": 0.3,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 1W-1D-2L (-12 avg over 4)"
-       },
-       {
-        "label": "Venue",
-        "weight": 0.1,
-        "value": -0.5,
-        "detail": "Away at Youghal"
-       }
-      ],
-      "commonOpponents": [
-       {
-        "opponent": "Fermoy RFC",
-        "ballincolligMargin": -4,
-        "opponentMargin": -28,
-        "diff": 24,
-        "ballincolligScore": "15-19",
-        "opponentScore": "7-35"
-       },
-       {
-        "opponent": "Cobh Pirates RFC",
-        "ballincolligMargin": -2,
-        "opponentMargin": 7,
-        "diff": -9,
-        "ballincolligScore": "22-24",
-        "opponentScore": "17-10"
-       },
-       {
-        "opponent": "Midleton RFC",
-        "ballincolligMargin": -31,
-        "opponentMargin": -26,
-        "diff": -5,
-        "ballincolligScore": "5-36",
-        "opponentScore": "7-33"
-       },
-       {
-        "opponent": "Galbally-Mitchelstown",
-        "ballincolligMargin": 9,
-        "opponentMargin": 0,
-        "diff": 9,
-        "ballincolligScore": "38-29",
-        "opponentScore": "31-31"
-       }
-      ],
-      "summary": "Line ball. Could go either way."
-     }
-    },
     {
      "date": "2027-01-23",
      "time": "12:00",
@@ -12966,7 +12862,7 @@
      "round": null,
      "rating": {
       "band": "red",
-      "score": -0.526,
+      "score": -0.57,
       "confidence": "high",
       "signals": [
        {
@@ -12984,8 +12880,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.603,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 3W-0D-0L (+15 avg over 3)"
+        "value": -0.823,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 3W-0D-0L (+15 avg over 3)"
        },
        {
         "label": "Venue",
@@ -13036,7 +12932,7 @@
      "round": null,
      "rating": {
       "band": "yellow",
-      "score": 0.087,
+      "score": 0.043,
       "confidence": "high",
       "signals": [
        {
@@ -13054,8 +12950,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.087,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 2W-1D-2L (-0 avg over 5)"
+        "value": -0.307,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 2W-1D-2L (-0 avg over 5)"
        },
        {
         "label": "Venue",
@@ -13122,7 +13018,7 @@
      "round": null,
      "rating": {
       "band": "red",
-      "score": -0.314,
+      "score": -0.358,
       "confidence": "high",
       "signals": [
        {
@@ -13140,8 +13036,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.047,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 2W-0D-3L (-1 avg over 5)"
+        "value": -0.267,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 2W-0D-3L (-1 avg over 5)"
        },
        {
         "label": "Venue",
@@ -13151,6 +13047,14 @@
        }
       ],
       "commonOpponents": [
+       {
+        "opponent": "Bantry Bay-Skibbereen",
+        "ballincolligMargin": -25,
+        "opponentMargin": 30,
+        "diff": -55,
+        "ballincolligScore": "14-39",
+        "opponentScore": "30-0"
+       },
        {
         "opponent": "Bandon RFC",
         "ballincolligMargin": -9,
@@ -13166,14 +13070,6 @@
         "diff": -3,
         "ballincolligScore": "5-36",
         "opponentScore": "0-28"
-       },
-       {
-        "opponent": "Bantry Bay-Skibbereen",
-        "ballincolligMargin": -25,
-        "opponentMargin": 30,
-        "diff": -55,
-        "ballincolligScore": "14-39",
-        "opponentScore": "30-0"
        },
        {
         "opponent": "Cork Constitution FC White",
@@ -13205,6 +13101,22 @@
     }
    ],
    "results": [
+    {
+     "date": "2026-12-13",
+     "comp": "Boys Clubs U14 South Munster League Group 1",
+     "compId": "220164",
+     "compUrl": "https://munsterrugby.sportlomo.com/league/220164/",
+     "ourTeam": "Ballincollig RFC",
+     "opponent": "Youghal RFC",
+     "pf": 22,
+     "pa": 37,
+     "triesFor": 0,
+     "triesAgainst": 0,
+     "venue": "Youghal",
+     "home": false,
+     "round": "6th Round",
+     "outcome": "L"
+    },
     {
      "date": "2026-12-05",
      "comp": "Boys Clubs U14 South Munster Dev 2014 Group 2 NC",
@@ -13401,12 +13313,12 @@
       {
        "pos": 0,
        "team": "Old Christians RFC",
-       "pld": 5,
-       "w": 5,
+       "pld": 6,
+       "w": 6,
        "d": 0,
        "l": 0,
        "bp": null,
-       "pts": 20,
+       "pts": 24,
        "f": null,
        "a": null,
        "diff": null,
@@ -13415,10 +13327,24 @@
       {
        "pos": 0,
        "team": "Midleton RFC",
-       "pld": 4,
-       "w": 3,
+       "pld": 5,
+       "w": 4,
        "d": 0,
        "l": 1,
+       "bp": null,
+       "pts": 16,
+       "f": null,
+       "a": null,
+       "diff": null,
+       "tries": null
+      },
+      {
+       "pos": 0,
+       "team": "Fermoy RFC",
+       "pld": 5,
+       "w": 3,
+       "d": 0,
+       "l": 2,
        "bp": null,
        "pts": 12,
        "f": null,
@@ -13428,41 +13354,27 @@
       },
       {
        "pos": 0,
-       "team": "Cobh Pirates RFC",
-       "pld": 4,
-       "w": 2,
-       "d": 0,
-       "l": 2,
-       "bp": null,
-       "pts": 8,
-       "f": null,
-       "a": null,
-       "diff": null,
-       "tries": null
-      },
-      {
-       "pos": 0,
-       "team": "Fermoy RFC",
-       "pld": 4,
-       "w": 2,
-       "d": 0,
-       "l": 2,
-       "bp": null,
-       "pts": 8,
-       "f": null,
-       "a": null,
-       "diff": null,
-       "tries": null
-      },
-      {
-       "pos": 0,
        "team": "Youghal RFC",
-       "pld": 4,
-       "w": 1,
+       "pld": 6,
+       "w": 2,
        "d": 1,
-       "l": 2,
+       "l": 3,
        "bp": null,
-       "pts": 6,
+       "pts": 10,
+       "f": null,
+       "a": null,
+       "diff": null,
+       "tries": null
+      },
+      {
+       "pos": 0,
+       "team": "Cobh Pirates RFC",
+       "pld": 5,
+       "w": 2,
+       "d": 0,
+       "l": 3,
+       "bp": null,
+       "pts": 8,
        "f": null,
        "a": null,
        "diff": null,
@@ -13471,10 +13383,10 @@
       {
        "pos": 0,
        "team": "Ballincollig RFC",
-       "pld": 5,
+       "pld": 6,
        "w": 1,
        "d": 0,
-       "l": 4,
+       "l": 5,
        "bp": null,
        "pts": 4,
        "f": null,
@@ -13485,10 +13397,10 @@
       {
        "pos": 0,
        "team": "Galbally-Mitchelstown",
-       "pld": 4,
+       "pld": 5,
        "w": 0,
        "d": 1,
-       "l": 3,
+       "l": 4,
        "bp": null,
        "pts": 2,
        "f": null,
@@ -13771,7 +13683,7 @@
      "nextMeeting": null,
      "rating": {
       "band": "yellow",
-      "score": 0.15,
+      "score": 0.101,
       "confidence": "high",
       "signals": [
        {
@@ -13789,11 +13701,19 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.373,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 1W-1D-3L (-14 avg over 5)"
+        "value": 0.153,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 1W-1D-3L (-14 avg over 5)"
        }
       ],
       "commonOpponents": [
+       {
+        "opponent": "Bantry Bay-Skibbereen",
+        "ballincolligMargin": -25,
+        "opponentMargin": 30,
+        "diff": -55,
+        "ballincolligScore": "14-39",
+        "opponentScore": "30-0"
+       },
        {
         "opponent": "Dolphin-Sundays Well",
         "ballincolligMargin": -2,
@@ -13809,14 +13729,6 @@
         "diff": 23,
         "ballincolligScore": "39-36",
         "opponentScore": "14-34"
-       },
-       {
-        "opponent": "Bantry Bay-Skibbereen",
-        "ballincolligMargin": -25,
-        "opponentMargin": 30,
-        "diff": -55,
-        "ballincolligScore": "14-39",
-        "opponentScore": "30-0"
        },
        {
         "opponent": "Cork Constitution FC White",
@@ -13961,7 +13873,7 @@
       "round": null,
       "rating": {
        "band": "yellow",
-       "score": 0.087,
+       "score": 0.043,
        "confidence": "high",
        "signals": [
         {
@@ -13979,8 +13891,8 @@
         {
          "label": "Recent form",
          "weight": 0.2,
-         "value": -0.087,
-         "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 2W-1D-2L (-0 avg over 5)"
+         "value": -0.307,
+         "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 2W-1D-2L (-0 avg over 5)"
         },
         {
          "label": "Venue",
@@ -14036,7 +13948,7 @@
      },
      "rating": {
       "band": "yellow",
-      "score": 0.087,
+      "score": 0.043,
       "confidence": "high",
       "signals": [
        {
@@ -14054,8 +13966,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.087,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 2W-1D-2L (-0 avg over 5)"
+        "value": -0.307,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 2W-1D-2L (-0 avg over 5)"
        },
        {
         "label": "Venue",
@@ -14116,17 +14028,17 @@
      "tableRow": {
       "pos": 0,
       "team": "Cobh Pirates RFC",
-      "pld": 4,
+      "pld": 5,
       "w": 2,
       "d": 0,
-      "l": 2,
+      "l": 3,
       "bp": null,
       "pts": 8,
       "f": null,
       "a": null,
       "diff": null,
       "tries": null,
-      "rowIndex": 3
+      "rowIndex": 5
      },
      "form": {
       "played": 5,
@@ -14138,6 +14050,20 @@
       "avgMargin": -3.0,
       "winRate": 0.6,
       "last5": [
+       {
+        "team": "Cobh Pirates RFC",
+        "opponent": "Midleton RFC",
+        "oppKey": "midleton rfc",
+        "pf": 0,
+        "pa": 30,
+        "margin": -30,
+        "outcome": "L",
+        "date": "2026-12-12",
+        "venue": "Towns Park",
+        "comp": "Boys Clubs U14 South Munster League Group 1",
+        "compId": "220164",
+        "home": false
+       },
        {
         "team": "Cobh Pirates RFC",
         "opponent": "Ballincollig RFC White",
@@ -14193,20 +14119,6 @@
         "comp": "Boys Clubs U14 South Munster League Group 1",
         "compId": "220164",
         "home": false
-       },
-       {
-        "team": "Cobh Pirates RFC",
-        "opponent": "Old Christians RFC",
-        "oppKey": "old christians rfc",
-        "pf": 0,
-        "pa": 30,
-        "margin": -30,
-        "outcome": "L",
-        "date": "2026-10-17",
-        "venue": "Rathcooney",
-        "comp": "Boys Clubs U14 South Munster League Group 1",
-        "compId": "220164",
-        "home": false
        }
       ]
      },
@@ -14247,29 +14159,37 @@
      "nextMeeting": null,
      "rating": {
       "band": "yellow",
-      "score": -0.121,
+      "score": -0.166,
       "confidence": "high",
       "signals": [
        {
         "label": "Common opponents",
         "weight": 0.45,
-        "value": -0.078,
-        "detail": "3 shared opponent(s), average margin swing -2 pts"
+        "value": -0.107,
+        "detail": "5 shared opponent(s), average margin swing -3 pts"
        },
        {
         "label": "League form",
         "weight": 0.25,
-        "value": -0.3,
-        "detail": "0.8 vs 2.0 league points per game"
+        "value": -0.233,
+        "detail": "0.7 vs 1.6 league points per game"
        },
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.007,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 3W-0D-2L (-3 avg over 5)"
+        "value": -0.213,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 3W-0D-2L (-3 avg over 5)"
        }
       ],
       "commonOpponents": [
+       {
+        "opponent": "Youghal RFC",
+        "ballincolligMargin": -15,
+        "opponentMargin": -7,
+        "diff": -8,
+        "ballincolligScore": "22-37",
+        "opponentScore": "10-17"
+       },
        {
         "opponent": "Old Christians RFC",
         "ballincolligMargin": -30,
@@ -14285,6 +14205,14 @@
         "diff": -14,
         "ballincolligScore": "15-19",
         "opponentScore": "24-14"
+       },
+       {
+        "opponent": "Midleton RFC",
+        "ballincolligMargin": -31,
+        "opponentMargin": -30,
+        "diff": -1,
+        "ballincolligScore": "5-36",
+        "opponentScore": "0-30"
        },
        {
         "opponent": "Crosshaven/Cork Con",
@@ -14420,7 +14348,7 @@
      "nextMeeting": null,
      "rating": {
       "band": "red",
-      "score": -0.795,
+      "score": -0.844,
       "confidence": "high",
       "signals": [
        {
@@ -14438,8 +14366,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.767,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 5W-0D-0L (+20 avg over 5)"
+        "value": -0.987,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 5W-0D-0L (+20 avg over 5)"
        }
       ],
       "commonOpponents": [
@@ -14566,7 +14494,7 @@
       "round": null,
       "rating": {
        "band": "red",
-       "score": -0.526,
+       "score": -0.57,
        "confidence": "high",
        "signals": [
         {
@@ -14584,8 +14512,8 @@
         {
          "label": "Recent form",
          "weight": 0.2,
-         "value": -0.603,
-         "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 3W-0D-0L (+15 avg over 3)"
+         "value": -0.823,
+         "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 3W-0D-0L (+15 avg over 3)"
         },
         {
          "label": "Venue",
@@ -14625,7 +14553,7 @@
      },
      "rating": {
       "band": "red",
-      "score": -0.526,
+      "score": -0.57,
       "confidence": "high",
       "signals": [
        {
@@ -14643,8 +14571,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.603,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 3W-0D-0L (+15 avg over 3)"
+        "value": -0.823,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 3W-0D-0L (+15 avg over 3)"
        },
        {
         "label": "Venue",
@@ -14790,7 +14718,7 @@
      "nextMeeting": null,
      "rating": {
       "band": "red",
-      "score": -0.331,
+      "score": -0.379,
       "confidence": "high",
       "signals": [
        {
@@ -14808,8 +14736,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.3,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 3W-0D-1L (+6 avg over 4)"
+        "value": -0.52,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 3W-0D-1L (+6 avg over 4)"
        }
       ],
       "commonOpponents": [
@@ -14848,28 +14776,42 @@
      "tableRow": {
       "pos": 0,
       "team": "Fermoy RFC",
-      "pld": 4,
-      "w": 2,
+      "pld": 5,
+      "w": 3,
       "d": 0,
       "l": 2,
       "bp": null,
-      "pts": 8,
+      "pts": 12,
       "f": null,
       "a": null,
       "diff": null,
       "tries": null,
-      "rowIndex": 4
+      "rowIndex": 3
      },
      "form": {
       "played": 5,
       "w": 2,
       "d": 1,
       "l": 2,
-      "pf": 108,
-      "pa": 96,
-      "avgMargin": 2.4,
+      "pf": 101,
+      "pa": 108,
+      "avgMargin": -1.4,
       "winRate": 0.4,
       "last5": [
+       {
+        "team": "Fermoy RFC",
+        "opponent": "Galbally-Mitchelstown",
+        "oppKey": "galbally mitchelstown",
+        "pf": 28,
+        "pa": 19,
+        "margin": 9,
+        "outcome": "W",
+        "date": "2026-12-13",
+        "venue": "Fermoy",
+        "comp": "Boys Clubs U14 South Munster League Group 1",
+        "compId": "220164",
+        "home": false
+       },
        {
         "team": "Fermoy RFC",
         "opponent": "Ballincollig RFC",
@@ -14925,20 +14867,6 @@
         "comp": "Boys Clubs U14 South Munster League Group 1",
         "compId": "220164",
         "home": false
-       },
-       {
-        "team": "Fermoy RFC",
-        "opponent": "Youghal RFC",
-        "oppKey": "youghal rfc",
-        "pf": 35,
-        "pa": 7,
-        "margin": 28,
-        "outcome": "W",
-        "date": "2026-10-05",
-        "venue": "Fermoy",
-        "comp": "Boys Clubs U14 South Munster League Group 1",
-        "compId": "220164",
-        "home": false
        }
       ]
      },
@@ -14963,29 +14891,37 @@
      "nextMeeting": null,
      "rating": {
       "band": "red",
-      "score": -0.222,
+      "score": -0.409,
       "confidence": "high",
       "signals": [
        {
         "label": "Common opponents",
         "weight": 0.45,
-        "value": -0.2,
-        "detail": "2 shared opponent(s), average margin swing -6 pts"
+        "value": -0.458,
+        "detail": "4 shared opponent(s), average margin swing -14 pts"
        },
        {
         "label": "League form",
         "weight": 0.25,
-        "value": -0.3,
-        "detail": "0.8 vs 2.0 league points per game"
+        "value": -0.433,
+        "detail": "0.7 vs 2.4 league points per game"
        },
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.173,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 2W-1D-2L (+2 avg over 5)"
+        "value": -0.267,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 2W-1D-2L (-1 avg over 5)"
        }
       ],
       "commonOpponents": [
+       {
+        "opponent": "Youghal RFC",
+        "ballincolligMargin": -15,
+        "opponentMargin": 28,
+        "diff": -43,
+        "ballincolligScore": "22-37",
+        "opponentScore": "35-7"
+       },
        {
         "opponent": "Old Christians RFC",
         "ballincolligMargin": -30,
@@ -15001,6 +14937,14 @@
         "diff": 8,
         "ballincolligScore": "22-24",
         "opponentScore": "14-24"
+       },
+       {
+        "opponent": "Galbally-Mitchelstown",
+        "ballincolligMargin": 9,
+        "opponentMargin": 9,
+        "diff": 0,
+        "ballincolligScore": "38-29",
+        "opponentScore": "28-19"
        }
       ],
       "summary": "A hard one. Expect to be underdogs."
@@ -15013,10 +14957,10 @@
      "tableRow": {
       "pos": 0,
       "team": "Galbally-Mitchelstown",
-      "pld": 4,
+      "pld": 5,
       "w": 0,
       "d": 1,
-      "l": 3,
+      "l": 4,
       "bp": null,
       "pts": 2,
       "f": null,
@@ -15026,15 +14970,29 @@
       "rowIndex": 7
      },
      "form": {
-      "played": 3,
+      "played": 4,
       "w": 0,
       "d": 1,
-      "l": 2,
-      "pf": 60,
-      "pa": 97,
-      "avgMargin": -12.3,
+      "l": 3,
+      "pf": 79,
+      "pa": 125,
+      "avgMargin": -11.5,
       "winRate": 0.0,
       "last5": [
+       {
+        "team": "Galbally-Mitchelstown",
+        "opponent": "Fermoy RFC",
+        "oppKey": "fermoy rfc",
+        "pf": 19,
+        "pa": 28,
+        "margin": -9,
+        "outcome": "L",
+        "date": "2026-12-13",
+        "venue": "Fermoy",
+        "comp": "Boys Clubs U14 South Munster League Group 1",
+        "compId": "220164",
+        "home": false
+       },
        {
         "team": "Galbally-Mitchelstown",
         "opponent": "Old Christians RFC",
@@ -15100,29 +15058,37 @@
      "nextMeeting": null,
      "rating": {
       "band": "yellow",
-      "score": 0.058,
+      "score": -0.033,
       "confidence": "high",
       "signals": [
        {
         "label": "Common opponents",
         "weight": 0.45,
-        "value": -0.067,
-        "detail": "1 shared opponent(s), average margin swing -2 pts"
+        "value": -0.133,
+        "detail": "3 shared opponent(s), average margin swing -4 pts"
        },
        {
         "label": "League form",
         "weight": 0.25,
-        "value": 0.075,
-        "detail": "0.8 vs 0.5 league points per game"
+        "value": 0.067,
+        "detail": "0.7 vs 0.4 league points per game"
        },
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.317,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 0W-1D-2L (-12 avg over 3)"
+        "value": 0.07,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 0W-1D-3L (-12 avg over 4)"
        }
       ],
       "commonOpponents": [
+       {
+        "opponent": "Youghal RFC",
+        "ballincolligMargin": -15,
+        "opponentMargin": 0,
+        "diff": -15,
+        "ballincolligScore": "22-37",
+        "opponentScore": "31-31"
+       },
        {
         "opponent": "Old Christians RFC",
         "ballincolligMargin": -30,
@@ -15130,6 +15096,14 @@
         "diff": -2,
         "ballincolligScore": "0-30",
         "opponentScore": "0-28"
+       },
+       {
+        "opponent": "Fermoy RFC",
+        "ballincolligMargin": -4,
+        "opponentMargin": -9,
+        "diff": 5,
+        "ballincolligScore": "15-19",
+        "opponentScore": "19-28"
        }
       ],
       "summary": "Line ball. Could go either way."
@@ -15257,7 +15231,7 @@
      "nextMeeting": null,
      "rating": {
       "band": "yellow",
-      "score": -0.11,
+      "score": -0.159,
       "confidence": "high",
       "signals": [
        {
@@ -15275,8 +15249,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.207,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 1W-0D-4L (-9 avg over 5)"
+        "value": -0.013,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 1W-0D-4L (-9 avg over 5)"
        }
       ],
       "commonOpponents": [
@@ -15447,7 +15421,7 @@
       "round": null,
       "rating": {
        "band": "red",
-       "score": -0.314,
+       "score": -0.358,
        "confidence": "high",
        "signals": [
         {
@@ -15465,8 +15439,8 @@
         {
          "label": "Recent form",
          "weight": 0.2,
-         "value": -0.047,
-         "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 2W-0D-3L (-1 avg over 5)"
+         "value": -0.267,
+         "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 2W-0D-3L (-1 avg over 5)"
         },
         {
          "label": "Venue",
@@ -15476,6 +15450,14 @@
         }
        ],
        "commonOpponents": [
+        {
+         "opponent": "Bantry Bay-Skibbereen",
+         "ballincolligMargin": -25,
+         "opponentMargin": 30,
+         "diff": -55,
+         "ballincolligScore": "14-39",
+         "opponentScore": "30-0"
+        },
         {
          "opponent": "Bandon RFC",
          "ballincolligMargin": -9,
@@ -15491,14 +15473,6 @@
          "diff": -3,
          "ballincolligScore": "5-36",
          "opponentScore": "0-28"
-        },
-        {
-         "opponent": "Bantry Bay-Skibbereen",
-         "ballincolligMargin": -25,
-         "opponentMargin": 30,
-         "diff": -55,
-         "ballincolligScore": "14-39",
-         "opponentScore": "30-0"
         },
         {
          "opponent": "Cork Constitution FC White",
@@ -15530,7 +15504,7 @@
      },
      "rating": {
       "band": "red",
-      "score": -0.314,
+      "score": -0.358,
       "confidence": "high",
       "signals": [
        {
@@ -15548,8 +15522,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.047,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 2W-0D-3L (-1 avg over 5)"
+        "value": -0.267,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 2W-0D-3L (-1 avg over 5)"
        },
        {
         "label": "Venue",
@@ -15559,6 +15533,14 @@
        }
       ],
       "commonOpponents": [
+       {
+        "opponent": "Bantry Bay-Skibbereen",
+        "ballincolligMargin": -25,
+        "opponentMargin": 30,
+        "diff": -55,
+        "ballincolligScore": "14-39",
+        "opponentScore": "30-0"
+       },
        {
         "opponent": "Bandon RFC",
         "ballincolligMargin": -9,
@@ -15574,14 +15556,6 @@
         "diff": -3,
         "ballincolligScore": "5-36",
         "opponentScore": "0-28"
-       },
-       {
-        "opponent": "Bantry Bay-Skibbereen",
-        "ballincolligMargin": -25,
-        "opponentMargin": 30,
-        "diff": -55,
-        "ballincolligScore": "14-39",
-        "opponentScore": "30-0"
        },
        {
         "opponent": "Cork Constitution FC White",
@@ -15618,12 +15592,12 @@
      "tableRow": {
       "pos": 0,
       "team": "Midleton RFC",
-      "pld": 4,
-      "w": 3,
+      "pld": 5,
+      "w": 4,
       "d": 0,
       "l": 1,
       "bp": null,
-      "pts": 12,
+      "pts": 16,
       "f": null,
       "a": null,
       "diff": null,
@@ -15635,11 +15609,25 @@
       "w": 4,
       "d": 0,
       "l": 1,
-      "pf": 124,
+      "pf": 147,
       "pa": 59,
-      "avgMargin": 13.0,
+      "avgMargin": 17.6,
       "winRate": 0.8,
       "last5": [
+       {
+        "team": "Midleton RFC",
+        "opponent": "Cobh Pirates RFC",
+        "oppKey": "cobh pirates rfc",
+        "pf": 30,
+        "pa": 0,
+        "margin": 30,
+        "outcome": "W",
+        "date": "2026-12-12",
+        "venue": "Towns Park",
+        "comp": "Boys Clubs U14 South Munster League Group 1",
+        "compId": "220164",
+        "home": false
+       },
        {
         "team": "Midleton RFC",
         "opponent": "Highfield RFC",
@@ -15695,20 +15683,6 @@
         "comp": "Boys Clubs U14 South Munster League Group 1",
         "compId": "220164",
         "home": false
-       },
-       {
-        "team": "Midleton RFC",
-        "opponent": "Ballincollig RFC White",
-        "oppKey": "ballincollig rfc white",
-        "pf": 7,
-        "pa": 0,
-        "margin": 7,
-        "outcome": "W",
-        "date": "2026-09-19",
-        "venue": "Towns Park",
-        "comp": "Boys Clubs U16 South Munster League Group 4",
-        "compId": "219627",
-        "home": false
        }
       ]
      },
@@ -15733,29 +15707,37 @@
      "nextMeeting": null,
      "rating": {
       "band": "red",
-      "score": -0.42,
+      "score": -0.755,
       "confidence": "high",
       "signals": [
        {
         "label": "Common opponents",
         "weight": 0.45,
-        "value": -0.3,
-        "detail": "2 shared opponent(s), average margin swing -9 pts"
+        "value": -0.758,
+        "detail": "4 shared opponent(s), average margin swing -23 pts"
        },
        {
         "label": "League form",
         "weight": 0.25,
-        "value": -0.55,
-        "detail": "0.8 vs 3.0 league points per game"
+        "value": -0.633,
+        "detail": "0.7 vs 3.2 league points per game"
        },
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.527,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 4W-0D-1L (+13 avg over 5)"
+        "value": -0.9,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 4W-0D-1L (+18 avg over 5)"
        }
       ],
       "commonOpponents": [
+       {
+        "opponent": "Youghal RFC",
+        "ballincolligMargin": -15,
+        "opponentMargin": 26,
+        "diff": -41,
+        "ballincolligScore": "22-37",
+        "opponentScore": "33-7"
+       },
        {
         "opponent": "Old Christians RFC",
         "ballincolligMargin": -30,
@@ -15763,6 +15745,14 @@
         "diff": -7,
         "ballincolligScore": "0-30",
         "opponentScore": "12-35"
+       },
+       {
+        "opponent": "Cobh Pirates RFC",
+        "ballincolligMargin": -2,
+        "opponentMargin": 30,
+        "diff": -32,
+        "ballincolligScore": "22-24",
+        "opponentScore": "30-0"
        },
        {
         "opponent": "Highfield RFC",
@@ -15783,12 +15773,12 @@
      "tableRow": {
       "pos": 0,
       "team": "Old Christians RFC",
-      "pld": 5,
-      "w": 5,
+      "pld": 6,
+      "w": 6,
       "d": 0,
       "l": 0,
       "bp": null,
-      "pts": 20,
+      "pts": 24,
       "f": null,
       "a": null,
       "diff": null,
@@ -15898,7 +15888,7 @@
      "nextMeeting": null,
      "rating": {
       "band": "red",
-      "score": -0.918,
+      "score": -0.95,
       "confidence": "high",
       "signals": [
        {
@@ -15910,14 +15900,14 @@
        {
         "label": "League form",
         "weight": 0.25,
-        "value": -0.8,
-        "detail": "0.8 vs 4.0 league points per game"
+        "value": -0.833,
+        "detail": "0.7 vs 4.0 league points per game"
        },
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.9,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 5W-0D-0L (+24 avg over 5)"
+        "value": -1,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 5W-0D-0L (+24 avg over 5)"
        }
       ],
       "commonOpponents": [
@@ -16065,7 +16055,7 @@
      "nextMeeting": null,
      "rating": {
       "band": "red",
-      "score": -0.446,
+      "score": -0.495,
       "confidence": "high",
       "signals": [
        {
@@ -16083,8 +16073,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.633,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 3W-0D-1L (+16 avg over 4)"
+        "value": -0.853,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 3W-0D-1L (+16 avg over 4)"
        }
       ],
       "commonOpponents": [
@@ -16115,28 +16105,42 @@
      "tableRow": {
       "pos": 0,
       "team": "Youghal RFC",
-      "pld": 4,
-      "w": 1,
+      "pld": 6,
+      "w": 2,
       "d": 1,
-      "l": 2,
+      "l": 3,
       "bp": null,
-      "pts": 6,
+      "pts": 10,
       "f": null,
       "a": null,
       "diff": null,
       "tries": null,
-      "rowIndex": 5
+      "rowIndex": 4
      },
      "form": {
-      "played": 4,
-      "w": 1,
+      "played": 5,
+      "w": 2,
       "d": 1,
       "l": 2,
-      "pf": 62,
-      "pa": 109,
-      "avgMargin": -11.8,
-      "winRate": 0.25,
+      "pf": 99,
+      "pa": 131,
+      "avgMargin": -6.4,
+      "winRate": 0.4,
       "last5": [
+       {
+        "team": "Youghal RFC",
+        "opponent": "Ballincollig RFC",
+        "oppKey": "ballincollig rfc",
+        "pf": 37,
+        "pa": 22,
+        "margin": 15,
+        "outcome": "W",
+        "date": "2026-12-13",
+        "venue": "Youghal",
+        "comp": "Boys Clubs U14 South Munster League Group 1",
+        "compId": "220164",
+        "home": false
+       },
        {
         "team": "Youghal RFC",
         "opponent": "Midleton RFC",
@@ -16195,88 +16199,28 @@
        }
       ]
      },
-     "headToHead": [],
-     "nextMeeting": {
-      "date": "2026-12-13",
-      "time": "12:30",
-      "comp": "Boys Clubs U14 South Munster League Group 1",
-      "compId": "220164",
-      "compUrl": "https://munsterrugby.sportlomo.com/league/220164/",
-      "ourTeam": "Ballincollig RFC",
-      "opponent": "Youghal RFC",
-      "venue": "Youghal",
-      "home": false,
-      "round": null,
-      "rating": {
-       "band": "yellow",
-       "score": 0.037,
-       "confidence": "high",
-       "signals": [
-        {
-         "label": "Common opponents",
-         "weight": 0.45,
-         "value": 0.158,
-         "detail": "4 shared opponent(s), average margin swing +5 pts"
-        },
-        {
-         "label": "League form",
-         "weight": 0.25,
-         "value": -0.175,
-         "detail": "0.8 vs 1.5 league points per game"
-        },
-        {
-         "label": "Recent form",
-         "weight": 0.2,
-         "value": 0.3,
-         "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 1W-1D-2L (-12 avg over 4)"
-        },
-        {
-         "label": "Venue",
-         "weight": 0.1,
-         "value": -0.5,
-         "detail": "Away at Youghal"
-        }
-       ],
-       "commonOpponents": [
-        {
-         "opponent": "Fermoy RFC",
-         "ballincolligMargin": -4,
-         "opponentMargin": -28,
-         "diff": 24,
-         "ballincolligScore": "15-19",
-         "opponentScore": "7-35"
-        },
-        {
-         "opponent": "Cobh Pirates RFC",
-         "ballincolligMargin": -2,
-         "opponentMargin": 7,
-         "diff": -9,
-         "ballincolligScore": "22-24",
-         "opponentScore": "17-10"
-        },
-        {
-         "opponent": "Midleton RFC",
-         "ballincolligMargin": -31,
-         "opponentMargin": -26,
-         "diff": -5,
-         "ballincolligScore": "5-36",
-         "opponentScore": "7-33"
-        },
-        {
-         "opponent": "Galbally-Mitchelstown",
-         "ballincolligMargin": 9,
-         "opponentMargin": 0,
-         "diff": 9,
-         "ballincolligScore": "38-29",
-         "opponentScore": "31-31"
-        }
-       ],
-       "summary": "Line ball. Could go either way."
+     "headToHead": [
+      {
+       "date": "2026-12-13",
+       "comp": "Boys Clubs U14 South Munster League Group 1",
+       "compId": "220164",
+       "compUrl": "https://munsterrugby.sportlomo.com/league/220164/",
+       "ourTeam": "Ballincollig RFC",
+       "opponent": "Youghal RFC",
+       "pf": 22,
+       "pa": 37,
+       "triesFor": 0,
+       "triesAgainst": 0,
+       "venue": "Youghal",
+       "home": false,
+       "round": "6th Round",
+       "outcome": "L"
       }
-     },
+     ],
+     "nextMeeting": null,
      "rating": {
       "band": "yellow",
-      "score": 0.037,
+      "score": -0.013,
       "confidence": "high",
       "signals": [
        {
@@ -16288,20 +16232,14 @@
        {
         "label": "League form",
         "weight": 0.25,
-        "value": -0.175,
-        "detail": "0.8 vs 1.5 league points per game"
+        "value": -0.25,
+        "detail": "0.7 vs 1.7 league points per game"
        },
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.3,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 1W-1D-2L (-12 avg over 4)"
-       },
-       {
-        "label": "Venue",
-        "weight": 0.1,
-        "value": -0.5,
-        "detail": "Away at Youghal"
+        "value": -0.1,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 2W-1D-2L (-6 avg over 5)"
        }
       ],
       "commonOpponents": [
@@ -16525,7 +16463,7 @@
      "nextMeeting": null,
      "rating": {
       "band": "yellow",
-      "score": 0.121,
+      "score": 0.053,
       "confidence": "medium",
       "signals": [
        {
@@ -16537,8 +16475,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.087,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 2W-1D-2L (-0 avg over 5)"
+        "value": -0.307,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 2W-1D-2L (-0 avg over 5)"
        }
       ],
       "commonOpponents": [
@@ -16596,11 +16534,25 @@
       "w": 2,
       "d": 1,
       "l": 2,
-      "pf": 108,
-      "pa": 96,
-      "avgMargin": 2.4,
+      "pf": 101,
+      "pa": 108,
+      "avgMargin": -1.4,
       "winRate": 0.4,
       "last5": [
+       {
+        "team": "Fermoy RFC",
+        "opponent": "Galbally-Mitchelstown",
+        "oppKey": "galbally mitchelstown",
+        "pf": 28,
+        "pa": 19,
+        "margin": 9,
+        "outcome": "W",
+        "date": "2026-12-13",
+        "venue": "Fermoy",
+        "comp": "Boys Clubs U14 South Munster League Group 1",
+        "compId": "220164",
+        "home": false
+       },
        {
         "team": "Fermoy RFC",
         "opponent": "Ballincollig RFC",
@@ -16656,20 +16608,6 @@
         "comp": "Boys Clubs U14 South Munster League Group 1",
         "compId": "220164",
         "home": false
-       },
-       {
-        "team": "Fermoy RFC",
-        "opponent": "Youghal RFC",
-        "oppKey": "youghal rfc",
-        "pf": 35,
-        "pa": 7,
-        "margin": 28,
-        "outcome": "W",
-        "date": "2026-10-05",
-        "venue": "Fermoy",
-        "comp": "Boys Clubs U14 South Munster League Group 1",
-        "compId": "220164",
-        "home": false
        }
       ]
      },
@@ -16693,24 +16631,32 @@
      ],
      "nextMeeting": null,
      "rating": {
-      "band": "yellow",
-      "score": -0.192,
+      "band": "red",
+      "score": -0.399,
       "confidence": "medium",
       "signals": [
        {
         "label": "Common opponents",
         "weight": 0.45,
-        "value": -0.2,
-        "detail": "2 shared opponent(s), average margin swing -6 pts"
+        "value": -0.458,
+        "detail": "4 shared opponent(s), average margin swing -14 pts"
        },
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.173,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 2W-1D-2L (+2 avg over 5)"
+        "value": -0.267,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 2W-1D-2L (-1 avg over 5)"
        }
       ],
       "commonOpponents": [
+       {
+        "opponent": "Youghal RFC",
+        "ballincolligMargin": -15,
+        "opponentMargin": 28,
+        "diff": -43,
+        "ballincolligScore": "22-37",
+        "opponentScore": "35-7"
+       },
        {
         "opponent": "Old Christians RFC",
         "ballincolligMargin": -30,
@@ -16726,9 +16672,17 @@
         "diff": 8,
         "ballincolligScore": "22-24",
         "opponentScore": "14-24"
+       },
+       {
+        "opponent": "Galbally-Mitchelstown",
+        "ballincolligMargin": 9,
+        "opponentMargin": 9,
+        "diff": 0,
+        "ballincolligScore": "38-29",
+        "opponentScore": "28-19"
        }
       ],
-      "summary": "Line ball. Could go either way."
+      "summary": "A hard one. Expect to be underdogs."
      }
     },
     {
@@ -16839,7 +16793,7 @@
      "nextMeeting": null,
      "rating": {
       "band": "red",
-      "score": -0.464,
+      "score": -0.532,
       "confidence": "medium",
       "signals": [
        {
@@ -16851,11 +16805,19 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.047,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 2W-0D-3L (-1 avg over 5)"
+        "value": -0.267,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 2W-0D-3L (-1 avg over 5)"
        }
       ],
       "commonOpponents": [
+       {
+        "opponent": "Bantry Bay-Skibbereen",
+        "ballincolligMargin": -25,
+        "opponentMargin": 30,
+        "diff": -55,
+        "ballincolligScore": "14-39",
+        "opponentScore": "30-0"
+       },
        {
         "opponent": "Bandon RFC",
         "ballincolligMargin": -9,
@@ -16871,14 +16833,6 @@
         "diff": -3,
         "ballincolligScore": "5-36",
         "opponentScore": "0-28"
-       },
-       {
-        "opponent": "Bantry Bay-Skibbereen",
-        "ballincolligMargin": -25,
-        "opponentMargin": 30,
-        "diff": -55,
-        "ballincolligScore": "14-39",
-        "opponentScore": "30-0"
        },
        {
         "opponent": "Cork Constitution FC White",
@@ -16924,78 +16878,14 @@
     }
    ],
    "record": {
-    "p": 4,
+    "p": 5,
     "w": 1,
-    "d": 0,
+    "d": 1,
     "l": 3,
-    "pf": 106,
-    "pa": 116
+    "pf": 137,
+    "pa": 147
    },
    "fixtures": [
-    {
-     "date": "2026-12-13",
-     "time": "12:00",
-     "comp": "Girls Clubs U16 Friendly",
-     "compId": "216132",
-     "compUrl": "https://munsterrugby.sportlomo.com/competition_fixtures_results/216132/",
-     "ourTeam": "Ballincollig RFC",
-     "opponent": "Bantry Bay-Skibbereen",
-     "venue": "Tanner Park",
-     "home": true,
-     "round": null,
-     "rating": {
-      "band": "green",
-      "score": 0.529,
-      "confidence": "high",
-      "signals": [
-       {
-        "label": "Common opponents",
-        "weight": 0.45,
-        "value": 0.667,
-        "detail": "3 shared opponent(s), average margin swing +20 pts"
-       },
-       {
-        "label": "Recent form",
-        "weight": 0.2,
-        "value": 0.233,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 2W-0D-3L (-10 avg over 5)"
-       },
-       {
-        "label": "Venue",
-        "weight": 0.1,
-        "value": 0.5,
-        "detail": "At Tanner Park"
-       }
-      ],
-      "commonOpponents": [
-       {
-        "opponent": "Bandon RFC",
-        "ballincolligMargin": -9,
-        "opponentMargin": -30,
-        "diff": 21,
-        "ballincolligScore": "24-33",
-        "opponentScore": "0-30"
-       },
-       {
-        "opponent": "Kinsale RFC",
-        "ballincolligMargin": 3,
-        "opponentMargin": -30,
-        "diff": 33,
-        "ballincolligScore": "39-36",
-        "opponentScore": "0-30"
-       },
-       {
-        "opponent": "Sundays Well-Carrigaline",
-        "ballincolligMargin": 9,
-        "opponentMargin": 3,
-        "diff": 6,
-        "ballincolligScore": "26-17",
-        "opponentScore": "17-14"
-       }
-      ],
-      "summary": "Ballincollig should be favourites."
-     }
-    },
     {
      "date": "2027-01-02",
      "time": "14:00",
@@ -17009,7 +16899,7 @@
      "round": null,
      "rating": {
       "band": "yellow",
-      "score": 0.038,
+      "score": -0.02,
       "confidence": "high",
       "signals": [
        {
@@ -17021,8 +16911,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.087,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 2W-1D-2L (-0 avg over 5)"
+        "value": -0.307,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 2W-1D-2L (-0 avg over 5)"
        },
        {
         "label": "Venue",
@@ -17078,6 +16968,22 @@
     }
    ],
    "results": [
+    {
+     "date": "2026-12-13",
+     "comp": "Girls Clubs U16 Friendly",
+     "compId": "216132",
+     "compUrl": "https://munsterrugby.sportlomo.com/competition_fixtures_results/216132/",
+     "ourTeam": "Ballincollig RFC",
+     "opponent": "Bantry Bay-Skibbereen",
+     "pf": 31,
+     "pa": 31,
+     "triesFor": 5,
+     "triesAgainst": 5,
+     "venue": "Tanner Park",
+     "home": true,
+     "round": null,
+     "outcome": "D"
+    },
     {
      "date": "2026-10-02",
      "comp": "Girls Clubs U16 Friendly",
@@ -17152,14 +17058,28 @@
      "tableRow": null,
      "form": {
       "played": 5,
-      "w": 2,
-      "d": 0,
+      "w": 1,
+      "d": 1,
       "l": 3,
-      "pf": 69,
-      "pa": 118,
-      "avgMargin": -9.8,
-      "winRate": 0.4,
+      "pf": 48,
+      "pa": 122,
+      "avgMargin": -14.8,
+      "winRate": 0.2,
       "last5": [
+       {
+        "team": "Bantry Bay-Skibbereen",
+        "opponent": "Ballincollig RFC",
+        "oppKey": "ballincollig rfc",
+        "pf": 31,
+        "pa": 31,
+        "margin": 0,
+        "outcome": "D",
+        "date": "2026-12-13",
+        "venue": "Tanner Park",
+        "comp": "Girls Clubs U16 Friendly",
+        "compId": "216132",
+        "home": true
+       },
        {
         "team": "Bantry Bay-Skibbereen",
         "opponent": "Ballincollig RFC",
@@ -17215,24 +17135,26 @@
         "comp": "Boys Clubs U18.5 Munster Conference 5",
         "compId": "219967",
         "home": false
-       },
-       {
-        "team": "Bantry Bay-Skibbereen",
-        "opponent": "Ballincollig RFC",
-        "oppKey": "ballincollig rfc",
-        "pf": 52,
-        "pa": 27,
-        "margin": 25,
-        "outcome": "W",
-        "date": "2026-10-03",
-        "venue": "Tanner Park",
-        "comp": "Girls Clubs U18.5 Friendly",
-        "compId": "216134",
-        "home": true
        }
       ]
      },
      "headToHead": [
+      {
+       "date": "2026-12-13",
+       "comp": "Girls Clubs U16 Friendly",
+       "compId": "216132",
+       "compUrl": "https://munsterrugby.sportlomo.com/competition_fixtures_results/216132/",
+       "ourTeam": "Ballincollig RFC",
+       "opponent": "Bantry Bay-Skibbereen",
+       "pf": 31,
+       "pa": 31,
+       "triesFor": 5,
+       "triesAgainst": 5,
+       "venue": "Tanner Park",
+       "home": true,
+       "round": null,
+       "outcome": "D"
+      },
       {
        "date": "2026-09-20",
        "comp": "Girls Clubs U16 Friendly",
@@ -17250,74 +17172,11 @@
        "outcome": "L"
       }
      ],
-     "nextMeeting": {
-      "date": "2026-12-13",
-      "time": "12:00",
-      "comp": "Girls Clubs U16 Friendly",
-      "compId": "216132",
-      "compUrl": "https://munsterrugby.sportlomo.com/competition_fixtures_results/216132/",
-      "ourTeam": "Ballincollig RFC",
-      "opponent": "Bantry Bay-Skibbereen",
-      "venue": "Tanner Park",
-      "home": true,
-      "round": null,
-      "rating": {
-       "band": "green",
-       "score": 0.529,
-       "confidence": "high",
-       "signals": [
-        {
-         "label": "Common opponents",
-         "weight": 0.45,
-         "value": 0.667,
-         "detail": "3 shared opponent(s), average margin swing +20 pts"
-        },
-        {
-         "label": "Recent form",
-         "weight": 0.2,
-         "value": 0.233,
-         "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 2W-0D-3L (-10 avg over 5)"
-        },
-        {
-         "label": "Venue",
-         "weight": 0.1,
-         "value": 0.5,
-         "detail": "At Tanner Park"
-        }
-       ],
-       "commonOpponents": [
-        {
-         "opponent": "Bandon RFC",
-         "ballincolligMargin": -9,
-         "opponentMargin": -30,
-         "diff": 21,
-         "ballincolligScore": "24-33",
-         "opponentScore": "0-30"
-        },
-        {
-         "opponent": "Kinsale RFC",
-         "ballincolligMargin": 3,
-         "opponentMargin": -30,
-         "diff": 33,
-         "ballincolligScore": "39-36",
-         "opponentScore": "0-30"
-        },
-        {
-         "opponent": "Sundays Well-Carrigaline",
-         "ballincolligMargin": 9,
-         "opponentMargin": 3,
-         "diff": 6,
-         "ballincolligScore": "26-17",
-         "opponentScore": "17-14"
-        }
-       ],
-       "summary": "Ballincollig should be favourites."
-      }
-     },
+     "nextMeeting": null,
      "rating": {
       "band": "green",
-      "score": 0.529,
-      "confidence": "high",
+      "score": 0.517,
+      "confidence": "medium",
       "signals": [
        {
         "label": "Common opponents",
@@ -17328,14 +17187,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.233,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 2W-0D-3L (-10 avg over 5)"
-       },
-       {
-        "label": "Venue",
-        "weight": 0.1,
-        "value": 0.5,
-        "detail": "At Tanner Park"
+        "value": 0.18,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 1W-1D-3L (-15 avg over 5)"
        }
       ],
       "commonOpponents": [
@@ -17485,7 +17338,7 @@
       "round": null,
       "rating": {
        "band": "yellow",
-       "score": 0.038,
+       "score": -0.02,
        "confidence": "high",
        "signals": [
         {
@@ -17497,8 +17350,8 @@
         {
          "label": "Recent form",
          "weight": 0.2,
-         "value": -0.087,
-         "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 2W-1D-2L (-0 avg over 5)"
+         "value": -0.307,
+         "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 2W-1D-2L (-0 avg over 5)"
         },
         {
          "label": "Venue",
@@ -17554,7 +17407,7 @@
      },
      "rating": {
       "band": "yellow",
-      "score": 0.038,
+      "score": -0.02,
       "confidence": "high",
       "signals": [
        {
@@ -17566,8 +17419,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": -0.087,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 2W-1D-2L (-0 avg over 5)"
+        "value": -0.307,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 2W-1D-2L (-0 avg over 5)"
        },
        {
         "label": "Venue",
@@ -17638,6 +17491,20 @@
       "last5": [
        {
         "team": "Cobh Pirates RFC",
+        "opponent": "Midleton RFC",
+        "oppKey": "midleton rfc",
+        "pf": 0,
+        "pa": 30,
+        "margin": -30,
+        "outcome": "L",
+        "date": "2026-12-12",
+        "venue": "Towns Park",
+        "comp": "Boys Clubs U14 South Munster League Group 1",
+        "compId": "220164",
+        "home": false
+       },
+       {
+        "team": "Cobh Pirates RFC",
         "opponent": "Ballincollig RFC White",
         "oppKey": "ballincollig rfc white",
         "pf": 22,
@@ -17691,20 +17558,6 @@
         "comp": "Boys Clubs U14 South Munster League Group 1",
         "compId": "220164",
         "home": false
-       },
-       {
-        "team": "Cobh Pirates RFC",
-        "opponent": "Old Christians RFC",
-        "oppKey": "old christians rfc",
-        "pf": 0,
-        "pa": 30,
-        "margin": -30,
-        "outcome": "L",
-        "date": "2026-10-17",
-        "venue": "Rathcooney",
-        "comp": "Boys Clubs U14 South Munster League Group 1",
-        "compId": "220164",
-        "home": false
        }
       ]
      },
@@ -17729,23 +17582,31 @@
      "nextMeeting": null,
      "rating": {
       "band": "yellow",
-      "score": -0.052,
+      "score": -0.139,
       "confidence": "medium",
       "signals": [
        {
         "label": "Common opponents",
         "weight": 0.45,
-        "value": -0.078,
-        "detail": "3 shared opponent(s), average margin swing -2 pts"
+        "value": -0.107,
+        "detail": "5 shared opponent(s), average margin swing -3 pts"
        },
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.007,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 3W-0D-2L (-3 avg over 5)"
+        "value": -0.213,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 3W-0D-2L (-3 avg over 5)"
        }
       ],
       "commonOpponents": [
+       {
+        "opponent": "Youghal RFC",
+        "ballincolligMargin": -15,
+        "opponentMargin": -7,
+        "diff": -8,
+        "ballincolligScore": "22-37",
+        "opponentScore": "10-17"
+       },
        {
         "opponent": "Old Christians RFC",
         "ballincolligMargin": -30,
@@ -17761,6 +17622,14 @@
         "diff": -14,
         "ballincolligScore": "15-19",
         "opponentScore": "24-14"
+       },
+       {
+        "opponent": "Midleton RFC",
+        "ballincolligMargin": -31,
+        "opponentMargin": -30,
+        "diff": -1,
+        "ballincolligScore": "5-36",
+        "opponentScore": "0-30"
        },
        {
         "opponent": "Crosshaven/Cork Con",
@@ -17826,14 +17695,14 @@
      "nextMeeting": null,
      "rating": {
       "band": "green",
-      "score": 0.873,
+      "score": 0.653,
       "confidence": "low",
       "signals": [
        {
         "label": "Recent form",
         "weight": 0.067,
-        "value": 0.873,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 0W-0D-1L (-29 avg over 1)"
+        "value": 0.653,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 0W-0D-1L (-29 avg over 1)"
        }
       ],
       "commonOpponents": [],
@@ -17907,14 +17776,28 @@
      "tableRow": null,
      "form": {
       "played": 5,
-      "w": 2,
-      "d": 0,
+      "w": 1,
+      "d": 1,
       "l": 3,
-      "pf": 69,
-      "pa": 118,
-      "avgMargin": -9.8,
-      "winRate": 0.4,
+      "pf": 48,
+      "pa": 122,
+      "avgMargin": -14.8,
+      "winRate": 0.2,
       "last5": [
+       {
+        "team": "Bantry Bay-Skibbereen",
+        "opponent": "Ballincollig RFC",
+        "oppKey": "ballincollig rfc",
+        "pf": 31,
+        "pa": 31,
+        "margin": 0,
+        "outcome": "D",
+        "date": "2026-12-13",
+        "venue": "Tanner Park",
+        "comp": "Girls Clubs U16 Friendly",
+        "compId": "216132",
+        "home": true
+       },
        {
         "team": "Bantry Bay-Skibbereen",
         "opponent": "Ballincollig RFC",
@@ -17970,20 +17853,6 @@
         "comp": "Boys Clubs U18.5 Munster Conference 5",
         "compId": "219967",
         "home": false
-       },
-       {
-        "team": "Bantry Bay-Skibbereen",
-        "opponent": "Ballincollig RFC",
-        "oppKey": "ballincollig rfc",
-        "pf": 52,
-        "pa": 27,
-        "margin": 25,
-        "outcome": "W",
-        "date": "2026-10-03",
-        "venue": "Tanner Park",
-        "comp": "Girls Clubs U18.5 Friendly",
-        "compId": "216134",
-        "home": true
        }
       ]
      },
@@ -18008,7 +17877,7 @@
      "nextMeeting": null,
      "rating": {
       "band": "green",
-      "score": 0.533,
+      "score": 0.517,
       "confidence": "medium",
       "signals": [
        {
@@ -18020,8 +17889,8 @@
        {
         "label": "Recent form",
         "weight": 0.2,
-        "value": 0.233,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 2W-0D-3L (-10 avg over 5)"
+        "value": 0.18,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 1W-1D-3L (-15 avg over 5)"
        }
       ],
       "commonOpponents": [
@@ -18105,14 +17974,14 @@
      "nextMeeting": null,
      "rating": {
       "band": "green",
-      "score": 0.573,
+      "score": 0.353,
       "confidence": "low",
       "signals": [
        {
         "label": "Recent form",
         "weight": 0.067,
-        "value": 0.573,
-        "detail": "Ballincollig 1W-1D-3L (-3 avg over 5), opponent 0W-0D-1L (-20 avg over 1)"
+        "value": 0.353,
+        "detail": "Ballincollig 0W-2D-3L (-9 avg over 5), opponent 0W-0D-1L (-20 avg over 1)"
        }
       ],
       "commonOpponents": [],

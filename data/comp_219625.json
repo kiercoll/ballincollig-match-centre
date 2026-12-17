@@ -20,12 +20,12 @@
   {
    "pos": 0,
    "team": "Old Christians RFC",
-   "pld": 2,
-   "w": 2,
+   "pld": 3,
+   "w": 3,
    "d": 0,
    "l": 0,
    "bp": null,
-   "pts": 8,
+   "pts": 12,
    "f": null,
    "a": null,
    "diff": null,
@@ -48,10 +48,10 @@
   {
    "pos": 0,
    "team": "Kanturk RFC",
-   "pld": 3,
+   "pld": 4,
    "w": 1,
    "d": 0,
-   "l": 2,
+   "l": 3,
    "bp": null,
    "pts": 4,
    "f": null,
@@ -111,7 +111,7 @@
    "home": "Old Christians RFC",
    "away": "Kanturk RFC",
    "venue": "Rathcooney",
-   "round": null
+   "round": "3rd Round"
   },
   {
    "date": "2027-02-13",

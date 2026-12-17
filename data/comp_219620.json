@@ -20,12 +20,12 @@
   {
    "pos": 0,
    "team": "Kanturk RFC",
-   "pld": 2,
-   "w": 2,
+   "pld": 3,
+   "w": 3,
    "d": 0,
    "l": 0,
    "bp": null,
-   "pts": 8,
+   "pts": 12,
    "f": null,
    "a": null,
    "diff": null,
@@ -48,10 +48,10 @@
   {
    "pos": 0,
    "team": "Crosshaven/Cork Con",
-   "pld": 1,
+   "pld": 2,
    "w": 0,
    "d": 0,
-   "l": 1,
+   "l": 2,
    "bp": null,
    "pts": 0,
    "f": null,
@@ -77,6 +77,14 @@
  "fixtures": [
   {
    "date": "2026-12-19",
+   "time": "12:00",
+   "home": "Kanturk RFC",
+   "away": "Crosshaven/Cork Con",
+   "venue": "Kanturk",
+   "round": "2nd Round"
+  },
+  {
+   "date": "2026-12-30",
    "time": null,
    "home": "TBC",
    "away": "Muskerry RFC",
@@ -84,19 +92,11 @@
    "round": null
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-30",
    "time": "12:00",
    "home": "Ballincollig RFC",
    "away": "Muskerry RFC",
    "venue": "Tanner Park",
-   "round": null
-  },
-  {
-   "date": "2026-12-19",
-   "time": "12:00",
-   "home": "Kanturk RFC",
-   "away": "Crosshaven/Cork Con",
-   "venue": "Kanturk",
    "round": null
   }
  ],

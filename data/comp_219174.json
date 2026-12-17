@@ -39,6 +39,20 @@
   },
   {
    "pos": 0,
+   "team": "Kanturk RFC 2nd XV",
+   "pld": 4,
+   "w": 4,
+   "d": 0,
+   "l": 0,
+   "bp": null,
+   "pts": 19,
+   "f": 109,
+   "a": 17,
+   "diff": 92,
+   "tries": 16
+  },
+  {
+   "pos": 0,
    "team": "Mallow RFC 2nd XV",
    "pld": 5,
    "w": 3,
@@ -64,20 +78,6 @@
    "a": 148,
    "diff": 23,
    "tries": 27
-  },
-  {
-   "pos": 0,
-   "team": "Kanturk RFC 2nd XV",
-   "pld": 3,
-   "w": 3,
-   "d": 0,
-   "l": 0,
-   "bp": null,
-   "pts": 14,
-   "f": 78,
-   "a": 7,
-   "diff": 71,
-   "tries": 11
   },
   {
    "pos": 0,
@@ -110,16 +110,16 @@
   {
    "pos": 0,
    "team": "Cobh Pirates RFC 2nd XV",
-   "pld": 2,
+   "pld": 3,
    "w": 0,
    "d": 1,
-   "l": 1,
+   "l": 2,
    "bp": null,
    "pts": 2,
-   "f": 19,
-   "a": 47,
-   "diff": -28,
-   "tries": 3
+   "f": 29,
+   "a": 78,
+   "diff": -49,
+   "tries": 5
   },
   {
    "pos": 0,
@@ -181,14 +181,6 @@
    "home": "Carrigaline RFC 1st XV",
    "away": "Douglas RFC 2nd XV",
    "venue": "Carrigaline",
-   "round": null
-  },
-  {
-   "date": "2026-12-11",
-   "time": "19:45",
-   "home": "Kanturk RFC 2nd XV",
-   "away": "Cobh Pirates RFC 2nd XV",
-   "venue": "Kanturk",
    "round": null
   },
   {
@@ -408,17 +400,6 @@
   },
   {
    "date": "2026-11-13",
-   "home": "Cobh Pirates RFC 2nd XV",
-   "homeScore": 19,
-   "homeTries": 3,
-   "away": "Muskerry RFC 2nd XV",
-   "awayScore": 19,
-   "awayTries": 3,
-   "venue": "Cobh",
-   "round": null
-  },
-  {
-   "date": "2026-11-13",
    "home": "Douglas RFC 2nd XV",
    "homeScore": 17,
    "homeTries": 3,
@@ -426,6 +407,17 @@
    "awayScore": 38,
    "awayTries": 6,
    "venue": "Youghal",
+   "round": null
+  },
+  {
+   "date": "2026-11-13",
+   "home": "Cobh Pirates RFC 2nd XV",
+   "homeScore": 19,
+   "homeTries": 3,
+   "away": "Muskerry RFC 2nd XV",
+   "awayScore": 19,
+   "awayTries": 3,
+   "venue": "Cobh",
    "round": null
   },
   {
@@ -482,6 +474,17 @@
    "awayTries": 4,
    "venue": "Tanner Park",
    "round": "0th Round"
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Kanturk RFC 2nd XV",
+   "homeScore": 31,
+   "homeTries": 5,
+   "away": "Cobh Pirates RFC 2nd XV",
+   "awayScore": 10,
+   "awayTries": 2,
+   "venue": "Kanturk",
+   "round": null
   }
  ]
 }

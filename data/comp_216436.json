@@ -24,14 +24,6 @@
    "away": "Bantry Bay RFC 1st XV",
    "venue": "Fermoy",
    "round": "2nd Round"
-  },
-  {
-   "date": "2026-12-13",
-   "time": "14:00",
-   "home": "Muskerry RFC 1st XV",
-   "away": "Ballincollig RFC 1st XV",
-   "venue": "Virgin Media Park",
-   "round": null
   }
  ],
  "results": [
@@ -89,6 +81,17 @@
    "awayTries": 7,
    "venue": "Charleville",
    "round": "3rd Round"
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Muskerry RFC 1st XV",
+   "homeScore": 13,
+   "homeTries": 2,
+   "away": "Ballincollig RFC 1st XV",
+   "awayScore": 19,
+   "awayTries": 3,
+   "venue": "Virgin Media Park",
+   "round": "4th Round"
   }
  ]
 }

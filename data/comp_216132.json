@@ -10,14 +10,6 @@
  "table": [],
  "fixtures": [
   {
-   "date": "2026-12-13",
-   "time": "12:00",
-   "home": "Ballincollig RFC",
-   "away": "Bantry Bay-Skibbereen",
-   "venue": "Tanner Park",
-   "round": null
-  },
-  {
    "date": "2027-01-02",
    "time": "14:00",
    "home": "Clonakilty RFC",
@@ -68,6 +60,17 @@
    "away": "Kinsale/Muskerry",
    "awayScore": 19,
    "awayTries": 2,
+   "venue": "Tanner Park",
+   "round": null
+  },
+  {
+   "date": "2026-12-13",
+   "home": "Ballincollig RFC",
+   "homeScore": 31,
+   "homeTries": 5,
+   "away": "Bantry Bay-Skibbereen",
+   "awayScore": 31,
+   "awayTries": 5,
    "venue": "Tanner Park",
    "round": null
   }

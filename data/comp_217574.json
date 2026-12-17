@@ -10,19 +10,19 @@
  "table": [],
  "fixtures": [
   {
-   "date": "2026-12-12",
-   "time": "17:30",
-   "home": "Charleville and District RFC 1st XV",
-   "away": "Thurles RFC 1st XV",
-   "venue": "Charleville",
-   "round": null
-  },
-  {
    "date": "2026-12-20",
    "time": "14:00",
    "home": "Ennis RFC 1st XV",
    "away": "Killarney RFC 1st XV",
    "venue": "Ennis",
+   "round": null
+  },
+  {
+   "date": "2026-12-20",
+   "time": "14:00",
+   "home": "Thurles RFC 1st XV",
+   "away": "Carrick on Suir RFC 1st XV",
+   "venue": "Thurles",
    "round": null
   }
  ],
@@ -124,6 +124,17 @@
    "awayScore": 10,
    "awayTries": 2,
    "venue": "Carrick-on-Suir",
+   "round": "2nd Round"
+  },
+  {
+   "date": "2026-12-12",
+   "home": "Charleville and District RFC 1st XV",
+   "homeScore": 15,
+   "homeTries": 2,
+   "away": "Thurles RFC 1st XV",
+   "awayScore": 45,
+   "awayTries": 7,
+   "venue": "Charleville",
    "round": "2nd Round"
   }
  ]

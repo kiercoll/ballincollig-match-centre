@@ -86,30 +86,30 @@
   {
    "pos": 0,
    "team": "Sundays Well RFC 1st XV",
-   "pld": 4,
+   "pld": 5,
    "w": 1,
-   "d": 0,
+   "d": 1,
    "l": 3,
-   "bp": 2,
-   "pts": 4,
-   "f": 39,
-   "a": 69,
+   "bp": 3,
+   "pts": 7,
+   "f": 65,
+   "a": 95,
    "diff": -30,
-   "tries": 7
+   "tries": 11
   },
   {
    "pos": 0,
    "team": "Ballincollig RFC 2nd XV",
-   "pld": 4,
+   "pld": 5,
    "w": 1,
-   "d": 0,
+   "d": 1,
    "l": 3,
-   "bp": 1,
-   "pts": 3,
-   "f": 57,
-   "a": 80,
+   "bp": 2,
+   "pts": 6,
+   "f": 83,
+   "a": 106,
    "diff": -23,
-   "tries": 9
+   "tries": 13
   }
  ],
  "fixtures": [
@@ -135,14 +135,6 @@
    "home": "UL Bohemian RFC 2nd XV",
    "away": "Sundays Well RFC 1st XV",
    "venue": "Annacotty",
-   "round": null
-  },
-  {
-   "date": "2026-12-11",
-   "time": "19:30",
-   "home": "Sundays Well RFC 1st XV",
-   "away": "Ballincollig RFC 2nd XV",
-   "venue": "Virgin Media Park",
    "round": null
   },
   {
@@ -380,6 +372,17 @@
    "awayScore": 21,
    "awayTries": 3,
    "venue": "Dungarvan",
+   "round": "0th Round"
+  },
+  {
+   "date": "2026-12-11",
+   "home": "Sundays Well RFC 1st XV",
+   "homeScore": 26,
+   "homeTries": 4,
+   "away": "Ballincollig RFC 2nd XV",
+   "awayScore": 26,
+   "awayTries": 4,
+   "venue": "Virgin Media Park",
    "round": "0th Round"
   }
  ]
